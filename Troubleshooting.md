@@ -39,18 +39,19 @@ To restore the original note type please do the following:
 3. Click on *Fields*
 4. Add, Delete, or Rename the listed field entries in order to restore the following list of default fields:
 
-
-    Question
-    Answer
-    SVG
-    Original Image
-    Header
-    Footer
-    Remarks
-    Sources
-    TempField3
-    TempField4
-    TempField5
+```
+Question
+Answer
+SVG
+Original Image
+Header
+Footer
+Remarks
+Sources
+TempField3
+TempField4
+TempField5
+```
 
 #### Card template
 
