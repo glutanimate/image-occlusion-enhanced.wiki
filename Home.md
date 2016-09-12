@@ -1,5 +1,3 @@
-# Image Occlusion Enhanced Wiki
-
 This is the landing page of the *Image Occlusion Enhanced* GitHub Wiki.
 
 ## Contents

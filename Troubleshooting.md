@@ -1,0 +1,199 @@
+<!-- MarkdownTOC -->
+
+- [General information](#general-information)
+  - [Basic troubleshooting procedure](#basic-troubleshooting-procedure)
+  - [Resetting note type and template to the defaults](#resetting-note-type-and-template-to-the-defaults)
+    - [Note type](#note-type)
+    - [Card template](#card-template)
+- [Specific issues](#specific-issues)
+  - [Answers flash for a half a second when reviewing cards](#answers-flash-for-a-half-a-second-when-reviewing-cards)
+  - [The Masks Editor is very glitchy for me](#the-masks-editor-is-very-glitchy-for-me)
+  - [An Error message appears whenever I try to review Image Occlusion cards or look at them in the Browser](#an-error-message-appears-whenever-i-try-to-review-image-occlusion-cards-or-look-at-them-in-the-browser)
+  - [The Masks Editor won't appear](#the-masks-editor-wont-appear)
+  - ['Unicode' or 'filename syntax' error message when opening an image](#unicode-or-filename-syntax-error-message-when-opening-an-image)
+  - [Can't open GIFs in Image Occlusion](#cant-open-gifs-in-image-occlusion)
+  - [The color options don't seem to be working](#the-color-options-dont-seem-to-be-working)
+
+<!-- /MarkdownTOC -->
+
+
+## General information
+
+### Basic troubleshooting procedure
+
+Before reporting an issue on [GitHub](https://github.com/Glutanimate/image-occlusion-enhanced/issues) or the [Anki support forums](https://anki.tenderapp.com/discussions/add-ons/7049-revamped-version-of-image-occlusion-2-for-anki-beta-testers-wanted) please check if any of the following steps fixes your problem:
+
+1. Restart Anki
+2. Try out a different image file
+3. Reinstall *Image Occlusion Enhanced*
+4. *Only if you've modified your IO note type, i.e. the fields or the card template*: Reset them to the defaults (see below)
+
+### Resetting note type and template to the defaults
+
+#### Note type
+
+To restore the original note type please do the following:
+
+1. Go to *Tools* → *Manage Note Types*
+2. Select the *Image Q/A - 2.0 Enhanced* entry
+3. Click on *Fields*
+4. Add, Delete, or Rename the listed field entries in order to restore the following list of default fields:
+    
+    Question
+    Answer
+    SVG
+    Original Image
+    Header
+    Footer
+    Remarks
+    Sources
+    TempField3
+    TempField4
+    TempField5
+
+#### Card template
+
+To restore the original card template please do the following:
+
+1. Go to *Tools* → *Manage Note Types*
+2. Select the *Image Q/A - 2.0 Enhanced* entry
+3. Click on *Cards*
+4. *If you are having trouble with empty cards being generated*: There should only be one Tab at top called *Image Q/A*. If there is more than one Tab please close the other ones by clicking on the *X*. This will remove all extraneous cards you might have added by accident.
+5. *If you are having trouble with your cards always ending up in one deck*: Click on *More* and make sure that it says *Deck override (off)* in the menu. If the override is on you will have to click on that menu option and clear out the deck name in the window that appears subsequently.
+6. *If you are having trouble with your card formatting*: Please fully restore the card template by copying and pasting the snippets below into the respective template fields.
+
+Default Front Template:
+
+    {{#Original Image}}
+    <div id="io-title">{{Header}}</div>
+    <div id="io-wrapper">
+      <div id="io-overlay">{{Question}}</div>
+      <div id="io-original">{{Original Image}}</div>
+    </div>
+    <div id="io-footer">{{Footer}}</div>
+    {{/Original Image}}
+
+Default Styling:
+
+    .card {
+      font-family: "Helvetica LT Std", Helvetica, Arial, Sans;
+      font-size: 150%;
+      text-align: center;
+      color: black;
+      background-color: white;
+    }
+
+    .io-field-descr{
+      font-weight: bold;
+    }
+
+    #io-title{
+      font-size: 1.1em;
+    }
+
+    #io-wrapper {
+      position:relative;
+      width: 100%;
+    }
+
+    #io-overlay {
+      position:absolute;
+      top:0;
+      width:100%;
+      z-index:3
+    }
+
+    #io-original {
+      position:relative;
+      top:0;
+      width:100%;
+      z-index:2
+    }
+
+    #io-question{
+      margin-top: 0.8em;
+    }
+
+    #io-footer{
+      margin-top: 0.8em;
+      max-width: 80%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+Default Back Template:
+
+    {{#Original Image}}
+    <div id="io-title">{{Header}}</div>
+    <div id="io-wrapper">
+      <div id="io-overlay">{{Answer}}</div>
+      <div id="io-original">{{Original Image}}</div>
+    </div>
+    <div id="io-footer">
+      {{#Footer}}
+        <div>{{Footer}}</div>
+        <hr>
+      {{/Footer}}
+      {{#Remarks}}
+        <div>
+          <span class="io-field-descr">Remarks: </span>{{Remarks}}
+        </div>
+      {{/Remarks}}
+        </br>
+      {{#Sources}}
+        <div>
+          <span class="io-field-descr">Sources: </span>{{Sources}}
+        </div>
+      {{/Sources}}
+    </div>
+    {{/Original Image}}
+
+If you've renamed any of the fields listed in the note template you will have to change the field names accordingly in the Front and Back templates above.
+
+## Specific issues
+
+### Answers flash for a half a second when reviewing cards
+
+Known issue on macOS. No workaround so far, I'm afraid.
+
+[Issue link](issues/15)
+
+### The Masks Editor is very glitchy for me
+
+Another macOS issue. Sorry, but as with the previous issue the problem lies deeper than Image Occlusion or even Anki itself. So no fix so far.
+
+### An Error message appears whenever I try to review Image Occlusion cards or look at them in the Browser
+
+Probably an issue with your local Image Occlusion note type. Please try [restoring it to the defaults](#note-type). Following that, please read [this](wiki/Customization#things-you-should-never-do) and update *Image Occlusion Enhanced* to the latest release.
+
+[Forum link](https://anki.tenderapp.com/discussions/add-ons/8138-image-occlusion-20-enhanced-list-index-out-of-range-in-_renderqa)
+
+### The Masks Editor won't appear
+
+If you're using Windows this might be because of special characters in your Windows user name. Some users have been able to fix this succesfully by changing their Anki profile location and/or switching to a different Windows user name:
+
+https://anki.tenderapp.com/discussions/add-ons/7636-image-occlusion
+
+https://anki.tenderapp.com/discussions/add-ons/7714-image-occlusion-unicode-warning
+
+If your user name doesn't contain any special characters you might just have to rename the file and or move it to a different directory, as outlined in the next issue.
+
+[Issue link](issues/13)
+
+### 'Unicode' or 'filename syntax' error message when opening an image
+
+Your image likely contains special characters that cause issues when using IO on Windows. Please try renaming your file and/or moving it to a directory that doesn't contain any special characters in its path.
+
+[Issue link](issues/5)
+
+### Can't open GIFs in Image Occlusion
+
+GIFs currently aren't supported on macOS and Windows.
+
+[Issue link](issues/11)
+
+### The color options don't seem to be working
+
+This is a known issue. As a workaround please restart Anki after changing any preferences in the Options dialog.
+
+[Issue link 1](issues/1), [Issue link 2](issues/4)
