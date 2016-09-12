@@ -1,7 +1,11 @@
 # Image Occlusion Enhanced Wiki
 
+This is the landing page of the *Image Occlusion Enhanced* GitHub Wiki.
+
 ## Contents
 
-- General Usage and Tips
-- Customizing the add-on
-- Troubleshooting
+- [Basic Usage of the Add-on](wiki/Usage)
+- [Settings and Customization](wiki/Customization)
+- [A few tips](wiki/Tips)
+- [Troubleshooting](wiki/Troubleshooting)
+
