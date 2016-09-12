@@ -32,4 +32,4 @@ These are all safe to perform, but please make sure you know what you are doing 
 
 ### Fixing a broken note type or template
 
-If you run into any issues after modifying your note type or template you can try restoring them to the defaults by following the instructions on the [Troubleshooting](wiki/Troubleshooting#resetting-note-type-and-template-to-the-defaults) page.
+If you run into any issues after modifying your note type or template you can try restoring them to the defaults by following the instructions on the [Troubleshooting](Troubleshooting#resetting-note-type-and-template-to-the-defaults) page.

@@ -38,7 +38,8 @@ To restore the original note type please do the following:
 2. Select the *Image Q/A - 2.0 Enhanced* entry
 3. Click on *Fields*
 4. Add, Delete, or Rename the listed field entries in order to restore the following list of default fields:
-    
+
+
     Question
     Answer
     SVG
@@ -62,7 +63,7 @@ To restore the original card template please do the following:
 5. *If you are having trouble with your cards always ending up in one deck*: Click on *More* and make sure that it says *Deck override (off)* in the menu. If the override is on you will have to click on that menu option and clear out the deck name in the window that appears subsequently.
 6. *If you are having trouble with your card formatting*: Please fully restore the card template by copying and pasting the snippets below into the respective template fields.
 
-Default Front Template:
+**Default Front Template**:
 
     {{#Original Image}}
     <div id="io-title">{{Header}}</div>
@@ -73,7 +74,7 @@ Default Front Template:
     <div id="io-footer">{{Footer}}</div>
     {{/Original Image}}
 
-Default Styling:
+**Default Styling**:
 
     .card {
       font-family: "Helvetica LT Std", Helvetica, Arial, Sans;
@@ -121,7 +122,7 @@ Default Styling:
       margin-right: auto;
     }
 
-Default Back Template:
+**Default Back Template**:
 
     {{#Original Image}}
     <div id="io-title">{{Header}}</div>
@@ -156,7 +157,7 @@ If you've renamed any of the fields listed in the note template you will have to
 
 Known issue on macOS. No workaround so far, I'm afraid.
 
-[Issue link](issues/15)
+[Issue link](https://github.com/Glutanimate/image-occlusion-enhanced/issues/15)
 
 ### The Masks Editor is very glitchy for me
 
@@ -164,7 +165,7 @@ Another macOS issue. Sorry, but as with the previous issue the problem lies deep
 
 ### An Error message appears whenever I try to review Image Occlusion cards or look at them in the Browser
 
-Probably an issue with your local Image Occlusion note type. Please try [restoring it to the defaults](#note-type). Following that, please read [this](wiki/Customization#things-you-should-never-do) and update *Image Occlusion Enhanced* to the latest release.
+Probably an issue with your local Image Occlusion note type. Please try [restoring it to the defaults](#note-type). Following that, please read [this](Customization#things-you-should-never-do) and update *Image Occlusion Enhanced* to the latest release.
 
 [Forum link](https://anki.tenderapp.com/discussions/add-ons/8138-image-occlusion-20-enhanced-list-index-out-of-range-in-_renderqa)
 
@@ -178,22 +179,22 @@ https://anki.tenderapp.com/discussions/add-ons/7714-image-occlusion-unicode-warn
 
 If your user name doesn't contain any special characters you might just have to rename the file and or move it to a different directory, as outlined in the next issue.
 
-[Issue link](issues/13)
+[Issue link](https://github.com/Glutanimate/image-occlusion-enhanced/issues/13)
 
 ### 'Unicode' or 'filename syntax' error message when opening an image
 
 Your image likely contains special characters that cause issues when using IO on Windows. Please try renaming your file and/or moving it to a directory that doesn't contain any special characters in its path.
 
-[Issue link](issues/5)
+[Issue link](https://github.com/Glutanimate/image-occlusion-enhanced/issues/5)
 
 ### Can't open GIFs in Image Occlusion
 
 GIFs currently aren't supported on macOS and Windows.
 
-[Issue link](issues/11)
+[Issue link](https://github.com/Glutanimate/image-occlusion-enhanced/issues/11)
 
 ### The color options don't seem to be working
 
 This is a known issue. As a workaround please restart Anki after changing any preferences in the Options dialog.
 
-[Issue link 1](issues/1), [Issue link 2](issues/4)
+[Issue link 1](https://github.com/Glutanimate/image-occlusion-enhanced/issues/1), [Issue link 2](https://github.com/Glutanimate/image-occlusion-enhanced/issues/4)
