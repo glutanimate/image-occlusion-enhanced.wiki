@@ -20,7 +20,7 @@ Image Occlusion might become unusable if you do any of this:
 
 - delete or rename the *Image Q/A - 2.0 Enhanced* note type
 - re-order the fields of the note-type
-- add new fields or removing existing ones
+- add new fields or remove existing ones
 - rename the following fields: *Question*, *Answer*, *SVG*, *Original Image*
 
 ### Things you can do
