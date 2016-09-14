@@ -1,3 +1,14 @@
+<!-- MarkdownTOC -->
+
+- [Hotkeys](#hotkeys)
+- [Using the layers dialog to create custom labels](#using-the-layers-dialog-to-create-custom-labels)
+- [Adding more shapes to your occlusions](#adding-more-shapes-to-your-occlusions)
+- [Using all available fields to their full extent](#using-all-available-fields-to-their-full-extent)
+- [Consistency across different note types](#consistency-across-different-note-types)
+
+<!-- /MarkdownTOC -->
+
+
 ### Hotkeys
 
 The Masks Editor ships with a number of useful keyboard shortcuts, e.g.:

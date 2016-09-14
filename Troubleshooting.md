@@ -1,18 +1,20 @@
 <!-- MarkdownTOC -->
 
 - [General information](#general-information)
-  - [Basic troubleshooting procedure](#basic-troubleshooting-procedure)
-  - [Resetting note type and template to the defaults](#resetting-note-type-and-template-to-the-defaults)
-    - [Note type](#note-type)
-    - [Card template](#card-template)
+    - [Basic troubleshooting procedure](#basic-troubleshooting-procedure)
+    - [Resetting note type and template to the defaults](#resetting-note-type-and-template-to-the-defaults)
+        - [Note type](#note-type)
+        - [Card template](#card-template)
 - [Specific issues](#specific-issues)
-  - [Answers flash for a half a second when reviewing cards](#answers-flash-for-a-half-a-second-when-reviewing-cards)
-  - [The Masks Editor is very glitchy for me](#the-masks-editor-is-very-glitchy-for-me)
-  - [An Error message appears whenever I try to review Image Occlusion cards or look at them in the Browser](#an-error-message-appears-whenever-i-try-to-review-image-occlusion-cards-or-look-at-them-in-the-browser)
-  - [The Masks Editor won't appear](#the-masks-editor-wont-appear)
-  - ['Unicode' or 'filename syntax' error message when opening an image](#unicode-or-filename-syntax-error-message-when-opening-an-image)
-  - [Can't open GIFs in Image Occlusion](#cant-open-gifs-in-image-occlusion)
-  - [The color options don't seem to be working](#the-color-options-dont-seem-to-be-working)
+    - [Answers flash for a half a second when reviewing cards](#answers-flash-for-a-half-a-second-when-reviewing-cards)
+    - [The Masks Editor is very glitchy for me](#the-masks-editor-is-very-glitchy-for-me)
+    - [An Error message appears whenever I try to review Image Occlusion cards or look at them in the Browser](#an-error-message-appears-whenever-i-try-to-review-image-occlusion-cards-or-look-at-them-in-the-browser)
+    - [The Masks Editor won't appear](#the-masks-editor-wont-appear)
+    - ['Unicode' or 'filename syntax' error message when opening an image](#unicode-or-filename-syntax-error-message-when-opening-an-image)
+    - [Can't open GIFs in Image Occlusion](#cant-open-gifs-in-image-occlusion)
+    - [The color options don't seem to be working](#the-color-options-dont-seem-to-be-working)
+    - [The add-on always creates more cards than I meant it to](#the-add-on-always-creates-more-cards-than-i-meant-it-to)
+    - [My custom labels and background shapes don't seem to be working](#my-custom-labels-and-background-shapes-dont-seem-to-be-working)
 
 <!-- /MarkdownTOC -->
 
@@ -25,7 +27,7 @@ Before reporting an issue on [GitHub](https://github.com/Glutanimate/image-occlu
 
 1. Restart Anki
 2. Try out a different image file
-3. Reinstall *Image Occlusion Enhanced*
+3. Reinstall *Image Occlusion Enhanced*. This will update the add-on to the latest version.
 4. *Only if you've modified your IO note type, i.e. the fields or the card template*: Reset them to the defaults (see below)
 
 ### Resetting note type and template to the defaults
@@ -60,7 +62,7 @@ To restore the original card template please do the following:
 1. Go to *Tools* → *Manage Note Types*
 2. Select the *Image Q/A - 2.0 Enhanced* entry
 3. Click on *Cards*
-4. *If you are having trouble with empty cards being generated*: There should only be one Tab at top called *Image Q/A*. If there is more than one Tab please close the other ones by clicking on the *X*. This will remove all extraneous cards you might have added by accident.
+4. *If you are having trouble with extra cards being generated*: There should only be one Tab at top called *Image Q/A*. If there is more than one Tab please close the other ones by clicking on the *X*. This will remove all extraneous cards you might have added by accident.
 5. *If you are having trouble with your cards always ending up in one deck*: Click on *More* and make sure that it says *Deck override (off)* in the menu. If the override is on you will have to click on that menu option and clear out the deck name in the window that appears subsequently.
 6. *If you are having trouble with your card formatting*: Please fully restore the card template by copying and pasting the snippets below into the respective template fields.
 
@@ -199,3 +201,15 @@ GIFs currently aren't supported on macOS and Windows.
 This is a known issue. As a workaround please restart Anki after changing any preferences in the Options dialog.
 
 [Issue link 1](https://github.com/Glutanimate/image-occlusion-enhanced/issues/1), [Issue link 2](https://github.com/Glutanimate/image-occlusion-enhanced/issues/4)
+
+### The add-on always creates more cards than I meant it to
+
+This could be because of two things:
+
+1. You modified the Image Occlusion note type by accident, adding an empty card to the note. If so please refer to [Card template](#card-template).
+2. You're drawing small additional shapes without noticing. This can happen sometimes as the editor is a bit over-sensitive when it comes to registering user input.
+    If you suspect that this is the case, try clicking on the grey background after you've drawn your occlusions. Then either use 'A' to highlight all shapes or 'Tab' to iterate through them. This should help you find accidental occlusions if there are any. Switching off the image layer in the layers sidebar on the right and zooming in slightly might make it easier to see them. Delete the additional shapes and the add-on should create the correct number of cards.
+
+### My custom labels and background shapes don't seem to be working
+
+Please make sure to use the Labels layer when adding custom labels or other elements to the background picture. Anything you draw on the Picture layer will get removed. Please see here for more information: [Using the layers dialog to create custom labels](#using-the-layers-dialog-to-create-custom-labels)
