@@ -15,6 +15,7 @@
     - [The color options don't seem to be working](#the-color-options-dont-seem-to-be-working)
     - [The add-on always creates more cards than I meant it to](#the-add-on-always-creates-more-cards-than-i-meant-it-to)
     - [My custom labels and background shapes don't seem to be working](#my-custom-labels-and-background-shapes-dont-seem-to-be-working)
+    - [My Image Occlusion cards always end up in the wrong deck](#my-image-occlusion-cards-always-end-up-in-the-wrong-deck)
 
 <!-- /MarkdownTOC -->
 
@@ -214,3 +215,9 @@ This could be because of two things:
 ### My custom labels and background shapes don't seem to be working
 
 Please make sure to use the Labels layer when adding custom labels or other elements to the background picture. Anything you draw on the Picture layer will get removed. Please see here for more information: [Using the layers dialog to create custom labels](Tips#using-the-layers-dialog-to-create-custom-labels)
+
+### My Image Occlusion cards always end up in the wrong deck
+
+The add-on will automatically try to use your last-used deck (the one you last added notes to). If you want to change the target deck you will have to use the deck selection button on the *Fields* Tab of the IO Editor (not the one in Anki's regular *Editor* window).
+
+If your cards still end up in another deck you might have a deck override set for the Image Occlusion note type. Please refer to [Card template](#card-template) for instructions on how to undo this.
