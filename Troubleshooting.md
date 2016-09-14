@@ -208,8 +208,9 @@ This could be because of two things:
 
 1. You modified the Image Occlusion note type by accident, adding an empty card to the note. If so please refer to [Card template](#card-template).
 2. You're drawing small additional shapes without noticing. This can happen sometimes as the editor is a bit over-sensitive when it comes to registering user input.
+    
     If you suspect that this is the case, try clicking on the grey background after you've drawn your occlusions. Then either use 'A' to highlight all shapes or 'Tab' to iterate through them. This should help you find accidental occlusions if there are any. Switching off the image layer in the layers sidebar on the right and zooming in slightly might make it easier to see them. Delete the additional shapes and the add-on should create the correct number of cards.
 
 ### My custom labels and background shapes don't seem to be working
 
-Please make sure to use the Labels layer when adding custom labels or other elements to the background picture. Anything you draw on the Picture layer will get removed. Please see here for more information: [Using the layers dialog to create custom labels](#using-the-layers-dialog-to-create-custom-labels)
+Please make sure to use the Labels layer when adding custom labels or other elements to the background picture. Anything you draw on the Picture layer will get removed. Please see here for more information: [Using the layers dialog to create custom labels](Tips/#using-the-layers-dialog-to-create-custom-labels)
