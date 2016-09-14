@@ -213,4 +213,4 @@ This could be because of two things:
 
 ### My custom labels and background shapes don't seem to be working
 
-Please make sure to use the Labels layer when adding custom labels or other elements to the background picture. Anything you draw on the Picture layer will get removed. Please see here for more information: [Using the layers dialog to create custom labels](Tips/#using-the-layers-dialog-to-create-custom-labels)
+Please make sure to use the Labels layer when adding custom labels or other elements to the background picture. Anything you draw on the Picture layer will get removed. Please see here for more information: [Using the layers dialog to create custom labels](Tips#using-the-layers-dialog-to-create-custom-labels)
