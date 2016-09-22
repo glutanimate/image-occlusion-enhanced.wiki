@@ -10,10 +10,11 @@
     - [The Masks Editor is very glitchy for me](#the-masks-editor-is-very-glitchy-for-me)
     - [An Error message appears whenever I try to review Image Occlusion cards or look at them in the Browser](#an-error-message-appears-whenever-i-try-to-review-image-occlusion-cards-or-look-at-them-in-the-browser)
     - [The Masks Editor won't appear](#the-masks-editor-wont-appear)
-    - ['Unicode' or 'filename syntax' error message when opening an image](#unicode-or-filename-syntax-error-message-when-opening-an-image)
+    - [I get an 'Unicode' or 'filename syntax' error message when opening an image](#i-get-an-unicode-or-filename-syntax-error-message-when-opening-an-image)
     - [Can't open GIFs in Image Occlusion](#cant-open-gifs-in-image-occlusion)
     - [The color options don't seem to be working](#the-color-options-dont-seem-to-be-working)
-    - [The add-on always creates more cards than I meant it to](#the-add-on-always-creates-more-cards-than-i-meant-it-to)
+    - [The add-on creates more cards than it should](#the-add-on-creates-more-cards-than-it-should)
+    - [Some of my Image Occlusion cards are empty](#some-of-my-image-occlusion-cards-are-empty)
     - [My custom labels and background shapes don't seem to be working](#my-custom-labels-and-background-shapes-dont-seem-to-be-working)
     - [My Image Occlusion cards always end up in the wrong deck](#my-image-occlusion-cards-always-end-up-in-the-wrong-deck)
 
@@ -55,6 +56,8 @@ TempField3
 TempField4
 TempField5
 ```
+
+In some instances resetting the note type might not work due to a corrupted database. If this is the case you will usually see an error message as soon as you try to edit the field list. Your only option to fix this lies in performing a database check via *Tools* → *Check Database*. **Warning: this will remove all Image Occlusion notes you've created since modifying your IO note type**. Having performed the check, you might still be left with some empty cards in your decks. To remove these go to  *Tools* → *Empty cards*. You should now be able to restore your IO note type by following steps 1-4 above.
 
 #### Card template
 
@@ -169,7 +172,7 @@ Another macOS issue. Sorry, but as with the previous issue the problem lies deep
 
 ### An Error message appears whenever I try to review Image Occlusion cards or look at them in the Browser
 
-Probably an issue with your local Image Occlusion note type. Please try [restoring it to the defaults](#note-type). Following that, please read [this](Customization#things-you-should-never-do) and update *Image Occlusion Enhanced* to the latest release.
+Probably an issue with your local Image Occlusion note type. Please try [restoring it to the defaults](#note-type). Following that, please read [this](Customization#things-you-should-never-do) and update *Image Occlusion Enhanced* to the latest release. More recent versions of the add-on prevent you from creating new IO notes if your note type is misconfigured.
 
 [Forum link](https://anki.tenderapp.com/discussions/add-ons/8138-image-occlusion-20-enhanced-list-index-out-of-range-in-_renderqa)
 
@@ -185,7 +188,7 @@ If your user name doesn't contain any special characters you might just have to 
 
 [Issue link](https://github.com/Glutanimate/image-occlusion-enhanced/issues/13)
 
-### 'Unicode' or 'filename syntax' error message when opening an image
+### I get an 'Unicode' or 'filename syntax' error message when opening an image
 
 Your image likely contains special characters that cause issues when using IO on Windows. Please try renaming your file and/or moving it to a directory that doesn't contain any special characters in its path.
 
@@ -203,7 +206,7 @@ This is a known issue. As a workaround please restart Anki after changing any pr
 
 [Issue link 1](https://github.com/Glutanimate/image-occlusion-enhanced/issues/1), [Issue link 2](https://github.com/Glutanimate/image-occlusion-enhanced/issues/4)
 
-### The add-on always creates more cards than I meant it to
+### The add-on creates more cards than it should
 
 This could be because of two things:
 
@@ -211,6 +214,10 @@ This could be because of two things:
 2. You're drawing small additional shapes without noticing. This can happen sometimes as the editor is a bit over-sensitive when it comes to registering user input.
     
     If you suspect that this is the case, try clicking on the grey background after you've drawn your occlusions. Then either use 'A' to highlight all shapes or 'Tab' to iterate through them. This should help you find accidental occlusions if there are any. Switching off the image layer in the layers sidebar on the right and zooming in slightly might make it easier to see them. Delete the additional shapes and the add-on should create the correct number of cards.
+
+### Some of my Image Occlusion cards are empty
+
+Please see [above](#the-add-on-creates-more-cards-than-it-should).
 
 ### My custom labels and background shapes don't seem to be working
 
