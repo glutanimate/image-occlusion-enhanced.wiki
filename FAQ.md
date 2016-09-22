@@ -1,6 +1,6 @@
 ### What is Image Occlusion?
 
-Image Occlusion is an add-on for the spaced repetition flashcard program [Anki](http://ankisrs.net/), but more specifically it describes a type of digital flashcard that is most akin to a graphical cloze deletion.
+Image Occlusion is an add-on for the spaced repetition flashcard program [Anki](http://ankisrs.net/), but more generally it describes a type of digital flashcard that is most akin to a graphical cloze deletion.
 
 ### How do Image Occlusion cards work?
 
