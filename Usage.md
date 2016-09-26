@@ -1,7 +1,6 @@
-This page will soon contain an updated tutorial on using *Image Occlusion Enhanced*.
+In the future this page will contain an updated manual to *Image Occlusion Enhanced*.
 
-Until then, please refer to tmbb's [comprehensive manual](http://tmbb.bitbucket.org/image-occlusion-2/) for a full guide on using Image Occlusion 2.0. Most of the instructions there still apply to *Image Occlusion Enhanced*
+Until then please refer to my [video tutorials](https://www.youtube.com/playlist?list=PL3MozITKTz5YFHDGB19ypxcYfJ1ITk_6o) for a general guide to IO Enhanced and the [Tips](Tips) and [Customization](Customization) Wiki sections for more specific questions.
 
-You will also find a lot of of video tutorials for Image Occlusion on [YouTube](https://www.youtube.com/results?sp=CAISAhAB&q=anki+image+occlusion).
+tmbb's [comprehensive manual on Image Occlusion 2.0](http://tmbb.bitbucket.org/image-occlusion-2/) is another great resource you might want to check out. Most the points there still apply to *Image Occlusion Enhanced*.
 
-For a number of pointers specific to this version of the add-on please check out [Tips](Tips) and [Customization](Customization).

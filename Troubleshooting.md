@@ -57,7 +57,9 @@ TempField4
 TempField5
 ```
 
-In some instances resetting the note type might not work due to a corrupted database. If this is the case you will usually see an error message as soon as you try to edit the field list. Your only option to fix this lies in performing a database check via *Tools* → *Check Database*. **Warning: this will remove all Image Occlusion notes you've created since modifying your IO note type**. Having performed the check, you might still be left with some empty cards in your decks. To remove these go to  *Tools* → *Empty cards*. You should now be able to restore your IO note type by following steps 1-4 above.
+In some instances resetting the note type might not work due to a corrupted database. If this is the case you will usually see an error message as soon as you try to edit the field list. Your only option to fix this lies in performing a database check via *Tools* → *Check Database*. **Warning: this will remove all Image Occlusion notes you've created since modifying your IO note type**.
+
+Having performed the check, you might still be left with some empty cards in your decks. To remove these go to  *Tools* → *Empty cards*. You should now be able to restore your IO note type by following steps 1-4 above.
 
 #### Card template
 
@@ -184,7 +186,7 @@ https://anki.tenderapp.com/discussions/add-ons/7636-image-occlusion
 
 https://anki.tenderapp.com/discussions/add-ons/7714-image-occlusion-unicode-warning
 
-If your user name doesn't contain any special characters you might just have to rename the file and or move it to a different directory, as outlined in the next issue.
+If your user name doesn't contain any special characters you might just have to rename the file and or move it to a different directory, as outlined in the next section.
 
 [Issue link](https://github.com/Glutanimate/image-occlusion-enhanced/issues/13)
 
