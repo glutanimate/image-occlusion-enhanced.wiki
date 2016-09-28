@@ -21,7 +21,7 @@ The Masks Editor ships with a number of useful keyboard shortcuts, e.g.:
 - <kbd>E</kbd> for the ellipse tool
 - <kbd>V</kbd> for the line tool
 - <kbd>T</kbd> for the text tool
-- <kbd>F</kbd> or <kbd>Ctrl</kbd> + <kbd>F</kbd> to fit the image to the canvas
+- <kbd>F</kbd> or <kbd>Ctrl + F</kbd> to fit the image to the canvas
 - <kbd>CTRL+Z/Y</kbd> to undo/redo
 - <kbd>X</kbd> to show the layers side panel
 
