@@ -16,11 +16,12 @@ The Masks Editor ships with a number of useful keyboard shortcuts, e.g.:
 - hold down <kbd>Shift</kbd> while clicking to select multiple shapes
 - <kbd>G</kbd> to group items and mark them as one single mask
 - <kbd>A</kbd> to select all items in the current layer
-- <kbd>V</kbd> for the selection tool
+- <kbd>S</kbd> for the selection tool
 - <kbd>R</kbd> for the rectangle tool
 - <kbd>E</kbd> for the ellipse tool
+- <kbd>V</kbd> for the line tool
 - <kbd>T</kbd> for the text tool
-- <kbd>C</kbd> to fit the image to the canvas
+- <kbd>F</kbd> or <kbd>Ctrl</kbd> + <kbd>F</kbd> to fit the image to the canvas
 - <kbd>CTRL+Z/Y</kbd> to undo/redo
 - <kbd>X</kbd> to show the layers side panel
 
