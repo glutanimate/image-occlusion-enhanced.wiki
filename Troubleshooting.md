@@ -1,25 +1,26 @@
+
+Important note: *Image Occlusion Enhanced has recently undergone a major update which means that most of the information provided in this Wiki only applies to the latest version. Please make sure to update your local add-on installation before proceeding.*
+
 <!-- MarkdownTOC -->
 
 - [General information](#general-information)
-    - [Basic troubleshooting procedure](#basic-troubleshooting-procedure)
-    - [Resetting note type and template to the defaults](#resetting-note-type-and-template-to-the-defaults)
-        - [Note type](#note-type)
-        - [Card template](#card-template)
+  - [Basic troubleshooting procedure](#basic-troubleshooting-procedure)
+  - [Resetting note type and template to the defaults](#resetting-note-type-and-template-to-the-defaults)
+    - [Note type](#note-type)
+    - [Card template](#card-template)
 - [Specific issues](#specific-issues)
-    - [Answers flash for a half a second when reviewing cards](#answers-flash-for-a-half-a-second-when-reviewing-cards)
-    - [The Masks Editor is very glitchy for me](#the-masks-editor-is-very-glitchy-for-me)
-    - [An Error message appears whenever I try to review Image Occlusion cards or look at them in the Browser](#an-error-message-appears-whenever-i-try-to-review-image-occlusion-cards-or-look-at-them-in-the-browser)
-    - [The Masks Editor won't appear](#the-masks-editor-wont-appear)
-    - [I get an 'Unicode' or 'filename syntax' error message when opening an image](#i-get-an-unicode-or-filename-syntax-error-message-when-opening-an-image)
-    - [Can't open GIFs in Image Occlusion](#cant-open-gifs-in-image-occlusion)
-    - [The color options don't seem to be working](#the-color-options-dont-seem-to-be-working)
-    - [The add-on creates more cards than it should](#the-add-on-creates-more-cards-than-it-should)
-    - [Some of my Image Occlusion cards are empty](#some-of-my-image-occlusion-cards-are-empty)
-    - [My custom labels and background shapes don't seem to be working](#my-custom-labels-and-background-shapes-dont-seem-to-be-working)
-    - [My Image Occlusion cards always end up in the wrong deck](#my-image-occlusion-cards-always-end-up-in-the-wrong-deck)
+  - [Answers flash for a half a second when reviewing cards](#answers-flash-for-a-half-a-second-when-reviewing-cards)
+  - [The Masks Editor is very glitchy for me](#the-masks-editor-is-very-glitchy-for-me)
+  - [An Error message appears whenever I try to review Image Occlusion cards or look at them in the Browser](#an-error-message-appears-whenever-i-try-to-review-image-occlusion-cards-or-look-at-them-in-the-browser)
+  - [The Masks Editor won't appear](#the-masks-editor-wont-appear)
+  - [I get an 'Unicode' or 'filename syntax' error message when opening an image](#i-get-an-unicode-or-filename-syntax-error-message-when-opening-an-image)
+  - [Can't open GIFs in Image Occlusion](#cant-open-gifs-in-image-occlusion)
+  - [The add-on creates more cards than it should](#the-add-on-creates-more-cards-than-it-should)
+  - [Some of my Image Occlusion cards are empty](#some-of-my-image-occlusion-cards-are-empty)
+  - [My custom labels and background shapes don't seem to be working](#my-custom-labels-and-background-shapes-dont-seem-to-be-working)
+  - [My Image Occlusion cards always end up in the wrong deck](#my-image-occlusion-cards-always-end-up-in-the-wrong-deck)
 
 <!-- /MarkdownTOC -->
-
 
 ## General information
 
@@ -39,22 +40,22 @@ Before reporting an issue on [GitHub](https://github.com/Glutanimate/image-occlu
 To restore the original note type please do the following:
 
 1. Go to *Tools* → *Manage Note Types*
-2. Select the *Image Q/A - 2.0 Enhanced* entry
+2. Select the *Image Occlusion Enhanced* entry
 3. Click on *Fields*
 4. Add, Delete, or Rename the listed field entries in order to restore the following list of default fields:
 
 ```
-Question
-Answer
-SVG
-Original Image
+ID (hidden)
 Header
+Image
 Footer
 Remarks
 Sources
-TempField3
-TempField4
-TempField5
+Extra 1
+Extra 2
+Question Mask
+Answer Mask
+Original Mask
 ```
 
 In some instances resetting the note type might not work due to a corrupted database. If this is the case you will usually see an error message as soon as you try to edit the field list. Your only option to fix this lies in performing a database check via *Tools* → *Check Database*. **Warning: this will remove all Image Occlusion notes you've created since modifying your IO note type**.
@@ -66,97 +67,147 @@ Having performed the check, you might still be left with some empty cards in you
 To restore the original card template please do the following:
 
 1. Go to *Tools* → *Manage Note Types*
-2. Select the *Image Q/A - 2.0 Enhanced* entry
+2. Select the *Image Occlusion Enhanced* entry
 3. Click on *Cards*
-4. *If you are having trouble with extra cards being generated*: There should only be one Tab at top called *Image Q/A*. If there is more than one Tab please close the other ones by clicking on the *X*. This will remove all extraneous cards you might have added by accident.
+4. *If you are having trouble with extra cards being generated*: There should only be one Tab at top called *IO Card*. If there is more than one Tab please close the other ones by clicking on the *X*. This will remove all extraneous cards you might have added by accident.
 5. *If you are having trouble with your cards always ending up in one deck*: Click on *More* and make sure that it says *Deck override (off)* in the menu. If the override is on you will have to click on that menu option and clear out the deck name in the window that appears subsequently.
 6. *If you are having trouble with your card formatting*: Please fully restore the card template by copying and pasting the snippets below into the respective template fields.
 
-**Default Front Template**:
+**Default Front Template**
 
-    {{#Original Image}}
-    <div id="io-title">{{Header}}</div>
-    <div id="io-wrapper">
-      <div id="io-overlay">{{Question}}</div>
-      <div id="io-original">{{Original Image}}</div>
-    </div>
-    <div id="io-footer">{{Footer}}</div>
-    {{/Original Image}}
+```html
+{{#Image}}
+<div id="io-header">{{Header}}</div>
+<div id="io-wrapper">
+  <div id="io-overlay">{{Question Mask}}</div>
+  <div id="io-original">{{Image}}</div>
+</div>
+<div id="io-footer">{{Footer}}</div>
+{{/Image}}
+```
 
-**Default Styling**:
+**Default Styling**
 
-    .card {
-      font-family: "Helvetica LT Std", Helvetica, Arial, Sans;
-      font-size: 150%;
-      text-align: center;
-      color: black;
-      background-color: white;
-    }
+```css
+/* GENERAL CARD STYLE */
+.card {
+  font-family: "Helvetica LT Std", Helvetica, Arial, Sans;
+  font-size: 150%;
+  text-align: center;
+  color: black;
+  background-color: white;
+}
 
-    .io-field-descr{
-      font-weight: bold;
-    }
+/* OCCLUSION CSS START - don't edit this */
+#io-overlay {
+  position:absolute;
+  top:0;
+  width:100%;
+  z-index:3
+}
 
-    #io-title{
-      font-size: 1.1em;
-    }
+#io-original {
+  position:relative;
+  top:0;
+  width:100%;
+  z-index:2
+}
 
-    #io-wrapper {
-      position:relative;
-      width: 100%;
-    }
+#io-wrapper {
+  position:relative;
+  width: 100%;
+}
+/* OCCLUSION CSS END */
 
-    #io-overlay {
-      position:absolute;
-      top:0;
-      width:100%;
-      z-index:3
-    }
+/* TEXT FIELD STYLES */
+#io-header{
+  font-size: 1.1em;
+  margin-bottom: 0.2em;
+}
 
-    #io-original {
-      position:relative;
-      top:0;
-      width:100%;
-      z-index:2
-    }
+#io-footer{
+  max-width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 0.8em;
+  font-style: italic;
+}
 
-    #io-question{
-      margin-top: 0.8em;
-    }
+/* the wrapper is needed to center the
+left-aligned blocks below it */
 
-    #io-footer{
-      margin-top: 0.8em;
-      max-width: 80%;
-      margin-left: auto;
-      margin-right: auto;
-    }
+#io-extra-wrapper{
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 0.5em;
+}
 
-**Default Back Template**:
+#io-extra{
+  text-align:center;
+  display: inline-block;
+}
 
-    {{#Original Image}}
-    <div id="io-title">{{Header}}</div>
-    <div id="io-wrapper">
-      <div id="io-overlay">{{Answer}}</div>
-      <div id="io-original">{{Original Image}}</div>
-    </div>
-    <div id="io-footer">
-      {{#Footer}}
-        <div>{{Footer}}</div>
-        <hr>
-      {{/Footer}}
-      {{#Remarks}}
-        <div>
-          <span class="io-field-descr">Remarks: </span>{{Remarks}}
-        </div>
-      {{/Remarks}}
-        </br>
-      {{#Sources}}
-        <div>
-          <span class="io-field-descr">Sources: </span>{{Sources}}
-        </div>
-      {{/Sources}}
-    </div>
-    {{/Original Image}}
+.io-extra-entry{
+  margin-top: 0.8em;
+  font-size: 0.9em;
+  text-align:left;
+}
+
+.io-field-descr{
+  margin-bottom: 0.2em;
+  font-weight: bold;
+  font-size: 1em;
+}
+
+/* ADJUSTMENTS FOR MOBILE */
+
+.card .mobile, #content .mobile {
+  font-size: 100%;
+  margin: 0;
+}
+
+#io-extra-wrapper .mobile {
+  width: 95%;
+}
+```
+
+**Default Back Template**
+
+```html
+{{#Image}}
+<div id="io-header">{{Header}}</div>
+<div id="io-wrapper">
+  <div id="io-overlay">{{Answer Mask}}</div>
+  <div id="io-original">{{Image}}</div>
+</div>
+{{#Footer}}<div id="io-footer">{{Footer}}</div>{{/Footer}}
+<div id="io-extra-wrapper">
+  <div id="io-extra">
+    {{#Remarks}}
+      <div class="io-extra-entry">
+        <div class="io-field-descr">Remarks</div>{{Remarks}}
+      </div>
+    {{/Remarks}}
+    {{#Sources}}
+      <div class="io-extra-entry">
+        <div class="io-field-descr">Sources</div>{{Sources}}
+      </div>
+    {{/Sources}}
+    {{#Extra 1}}
+      <div class="io-extra-entry">
+        <div class="io-field-descr">Extra 1</div>{{Extra 1}}
+      </div>
+    {{/Extra 1}}
+    {{#Extra 2}}
+      <div class="io-extra-entry">
+        <div class="io-field-descr">Extra 2</div>{{Extra 2}}
+      </div>
+    {{/Extra 2}}
+  </div>
+</div>
+{{/Image}}
+```
 
 If you've renamed any of the fields listed in the note template you will have to change the field names accordingly in the Front and Back templates above.
 
@@ -174,7 +225,7 @@ Another macOS issue. Sorry, but as with the previous issue the problem lies deep
 
 ### An Error message appears whenever I try to review Image Occlusion cards or look at them in the Browser
 
-Probably an issue with your local Image Occlusion note type. Please try [restoring it to the defaults](#note-type). Following that, please read [this](Customization#things-you-should-never-do) and update *Image Occlusion Enhanced* to the latest release. More recent versions of the add-on prevent you from creating new IO notes if your note type is misconfigured.
+Probably an issue with your local Image Occlusion note type. Please try [restoring it to the defaults](#note-type). Following that, please read [this](Customization#note-type) and update *Image Occlusion Enhanced* to the latest release. More recent versions of the add-on prevent you from creating new IO notes if your note type is misconfigured.
 
 [Forum link](https://anki.tenderapp.com/discussions/add-ons/8138-image-occlusion-20-enhanced-list-index-out-of-range-in-_renderqa)
 
@@ -201,12 +252,6 @@ Your image likely contains special characters that cause issues when using IO on
 GIFs currently aren't supported on macOS and Windows.
 
 [Issue link](https://github.com/Glutanimate/image-occlusion-enhanced/issues/11)
-
-### The color options don't seem to be working
-
-This is a known issue. As a workaround please restart Anki after changing any preferences in the Options dialog.
-
-[Issue link 1](https://github.com/Glutanimate/image-occlusion-enhanced/issues/1), [Issue link 2](https://github.com/Glutanimate/image-occlusion-enhanced/issues/4)
 
 ### The add-on creates more cards than it should
 

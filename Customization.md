@@ -1,46 +1,148 @@
+
+Important note: *Image Occlusion Enhanced has recently undergone a major update which means that most of the information provided in this Wiki only applies to the latest version. Please make sure to update your local add-on installation before proceeding.*
+
 <!-- MarkdownTOC -->
 
-- [Basic settings](#basic-settings)
-- [Note type and card template](#note-type-and-card-template)
-    - [A note of warning](#a-note-of-warning)
-        - [Things you should never do](#things-you-should-never-do)
-        - [Things you can do](#things-you-can-do)
-        - [Fixing a broken note type or template](#fixing-a-broken-note-type-or-template)
-    - [Styling tweaks](#styling-tweaks)
+- [Options](#options)
+- [Customization outside of the Options dialog](#customization-outside-of-the-options-dialog)
+    - [Note type](#note-type)
+        - [Anki's 'Note Types' dialog](#ankis-note-types-dialog)
+        - [Anki's 'Fields' dialog](#ankis-fields-dialog)
+        - [Anki's "Cards" dialog](#ankis-cards-dialog)
+    - [Fixing a broken note type or template](#fixing-a-broken-note-type-or-template)
 
 <!-- /MarkdownTOC -->
 
-## Basic settings
+## Options
 
-*Image Occlusion Enhanced* comes with a simple Options menu which you can access from Anki's main screen by going to *Tools* → *Image Occlusion (Options)*. *Question shape color* refers to the color of the shape you will be prompted for on your cards. *Initial shape color* refers to the rest of the shapes.
+*Image Occlusion Enhanced* comes with a simple Options menu which you can access from Anki's main screen by going to *Tools* → *Image Occlusion Enhanced Options*. Clicking on *Ok* will apply your settings. Hitting *Close* or closing the window will dismiss your changes. You can revert to the default options by clicking on *Restore Defaults* and hitting *Ok*.
 
-## Note type and card template
+The following options are available:
 
-### A note of warning
+**Colors**
 
-Editing the IO note type can be dangerous. If you move things around too much the add-on will become confused, resulting in error messages and weird behaviour. So please read the following paragraphs carefully before modifying your note type or template.
+- *Question mask*: Color of the masks you're being tested on
+- *Other masks*: Color of all other masks. This sets the initial color. The actual color can be customized from the Editor.
+- *Lines*: Default color of lines drawn by the Line tool, e.g. for labels
 
-#### Things you should never do
+**Other Editor Settings**
 
-Image Occlusion might become unusable if you do any of this:
+- *Line width*: Default width of lines drawn by the Line tool
+- *Label font*: Default font used by the text tool. If the selected font is unavailable on your system the cards will automatically fall back to Helvetica, Arial, or any other default sans-serif font
+- *Label size*: Default font size of the text tool
 
-- delete or rename the *Image Q/A - 2.0 Enhanced* note type
-- re-order the fields of the note-type
-- add new fields or remove existing ones
-- rename the following fields: *Question*, *Answer*, *SVG*, *Original Image*
+**Custom Field Names**
 
-#### Things you can do
+The entry fields provided in this section are **the one and only way to rename the default fields**. As the add-on needs to know which field names correspond to what data you will *have* to use this dialog to rename the default fields. If you rename these fields through Anki directly it will cause the add-on to stop working, prompting you to change them back.
 
-These are all safe to perform, but please make sure you know what you are doing before proceeding:
+Please note that this only applies to the default fields. Any fields you add manually can be freely renamed and rearranged in any way you wish.
 
-- rename the following fields: *Header*, *Footer*, *Remarks*, *Sources*, *TempField3*, *TempField4*, *TempField5*
-- modify the card template and CSS
+**Miscellaneous Settings**
 
-#### Fixing a broken note type or template
+- List of hidden fields: You can enter a comma-separated list of the fields you would like to ignore when editing a note. This will make the provided fields note-specific, meaning that you can use them to add information about each occluded item individually.
 
-If you run into any issues after modifying your note type or template you can try restoring them to the defaults by following the instructions on the [Troubleshooting](Troubleshooting#resetting-note-type-and-template-to-the-defaults) page.
+    A sample list could look like this: `Remarks,Extra 1,Extra 2`. If you've customized your field names please make sure to use the modified name for this list. This list also works for any additional fields you might have added to your note type.
 
-### Styling tweaks
+## Customization outside of the Options dialog
+
+### Note type
+
+#### Anki's 'Note Types' dialog
+
+There are only a limited number of settings you can customize about the *Image Occlusion Enhanced* note type in this screen.
+
+*Things you can do*
+
+- Customize the Fields (see below)
+- Customize the Cards (see below)
+- Customize all LaTeX settings under "Options"
+
+*Things you can't do*
+
+- Rename the *Image Occlusion Enhanced* note type
+    + if you rename the note type all cards with the renamed type will not be recognized by the add-on and will lose the ability to be edited
+    + any new notes you create after renaming the note type will simply use a new *Image Occlusion Enhanced* note type
+- Delete the *Image Occlusion Enhanced* note type
+    + This will delete all of your IO cards.
+
+#### Anki's 'Fields' dialog
+
+**Default fields**
+
+The default *Image Occlusion Enhanced* note type comes with 11 fields which are all necessary for the add-on to work properly:
+
+- ID (hidden)
+- Header
+- Image
+- Footer
+- Remarks
+- Sources
+- Extra 1
+- Extra 2
+- Question Mask
+- Answer Mask
+- Original Mask
+
+Customization of these fields outside the add-on options dialog is limited:
+
+*Things you can do*
+
+- Rearrange the fields: This is possible, but you should always keep the `ID (hidden)` field in the first position. The field is hidden by default anyway, so there really should be no need for you to rearrange it, but here is a more detailed explanation of why moving this field is a bad idea:
+    + The ID field contains a unique number that is used to identify each note and correlate it to its siblings. Having this set as your first field will prevent Anki from marking your notes as duplicates (as other fields like the `Header` or `Image` might be identical across different notes)
+    + A valid ID field is a prerequisite for editing existing notes. If you modify the field by accident you might lose the ability to edit your cards. For that reason the add-on will try to hide the field, but this only works if the ID field is the first field.
+- Change the editing font and all other field-specific options such as:
+    + *Sort by this field in the browser*
+    + *Remember last input*
+    + *Reverse text direction*
+
+*Things you can't do*
+
+- Delete any of the default fields
+- Rename any of the default fields
+    + this is only possible through the add-on options dialog
+
+**Custom Fields**
+
+From version 1.0 and up the add-on fully supports custom fields. You can add as many fields to the note type as you want, and rearrange and rename them in any way you wish. For ease of access your custom fields will appear next to all other fields in the IO Editor.
+
+**Setting up two-way sync between Anki's Editor and the IO Editor**
+
+The add-on provides a way to sync a defined list of fields between Anki's regular Editor window and the IO Editor. This can be useful when regularly switching between note types that use identical fields. For instance, if you have a basic note type with a `Sources` field you might want the IO Editor to use the last value of that field in Anki and vice-versa.
+
+This option is inactive by default, but you can enable it for a specific field by setting the *Remember last input* option from Anki's "Fields" dialog.
+
+#### Anki's "Cards" dialog
+
+**Cards**
+
+The *Image Occlusion Enhanced* note type only comes with one card by default which is called *IO Card*. You can freely rename this card, but please don't add any additional cards to the note type as this might lead to issues down the line.
+
+Other options you can fully customize in the "Cards" dialog:
+
+- *More* → *Deck Override*
+- *More* → *Browser Appearance*
+
+**Templates and Styling**
+
+The card templates can be fully customized as long you leave the following HTML snippets on both the front and back template intact:
+
+```html
+<div id="io-wrapper">
+  <div id="io-overlay">{{Question Mask}}</div>
+  <div id="io-original">{{Image}}</div>
+</div>
+```
+
+```html
+<div id="io-wrapper">
+  <div id="io-overlay">{{Answer Mask}}</div>
+  <div id="io-original">{{Image}}</div>
+</div>
+```
+
+The same principle applies to the Styling field. Please don't edit any of the styles in the `OCCLUSION CSS` section.
+
+**Styling Tweak Examples**
 
 These are various styling tweaks for the Image Occlusion card template, some of which were submitted by IO users (thanks!). To apply any of these, simply copy the code on the right and place it at the end of the *Styling* section in the IO *Cards* dialog.
 
@@ -48,3 +150,7 @@ These are various styling tweaks for the Image Occlusion card template, some of 
 |----------------------------------------------|--------------------------------------------|
 | Always display images in their original size | `img {max-width: none; max-height: none;}` |
 |                                              |                                            |
+
+### Fixing a broken note type or template
+
+If you run into any issues after modifying your note type or template you can try restoring it to default by following the instructions on the [Troubleshooting](Troubleshooting#resetting-note-type-and-template-to-the-defaults) page.
