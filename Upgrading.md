@@ -81,7 +81,7 @@ Make sure to check if your notes have been converted correctly. If not, you migh
 
 #### Making Your Notes Editable
 
-Changing your notes to the new note type alone is not enough to make them editable. The editing feature needs a few fields set up in a very specific way to work properly. *Image Occlusion Enhanced* comes with an note converter that can do this automatically. However, this is an **experimental** feature and the following caveats apply:
+Changing your notes to the new note type alone is not enough to make them editable. The editing feature needs a few fields set up in a very specific way to work properly. *Image Occlusion Enhanced* comes with a note converter that can do this automatically. However, this is an **experimental** feature and the following caveats apply:
 
 ----
 
