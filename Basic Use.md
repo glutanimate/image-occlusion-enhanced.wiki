@@ -55,13 +55,13 @@ You can invoke IO's Editing mode by clicking on the IO button in Anki's browser 
 - A valid *ID (Hidden)* field
 - A valid *Original Mask* field
 
-Please see [here]() for instructions on how you to convert older IO notes into editable notes.
+Please see [here](Upgrading#updating-old-notes) for instructions on how to convert older IO notes into editable notes.
 
 **Editing Notes**
 
-![Screenshot of IO in Editing Mode]()
+![Screenshot of IO in Editing Mode](https://github.com/Glutanimate/image-occlusion-enhanced/blob/master/screenshots/screenshot-io-editmode-2.png?raw=true)
 
-*General princple*
+*General Principle*
 
 When editing a single note, all changes to the fields or masks will be propagated to all notes that were created alongside the current note when the note generation button was clicked ("sibling notes"). For changes specific to a single card, i.e. a single occluded item, you will have to use Anki's regular editing screens.
 
@@ -86,7 +86,7 @@ The only exception to this are purely textual changes to fields like the header 
 
 *Fields and Tags*
 
-This works as you would expect. Any changes to the entry fields will be applied to all sibling notes. If you want to exempt a specific field from being globally editable you can add it to the list of hidden fields in IO's [Options dialog]().
+This works as you would expect. Any changes to the entry fields will be applied to all sibling notes. If you want to exempt a specific field from being globally editable you can add it to the list of hidden fields in IO's [Options dialog](Customization#options).
 
 *Masks*
 

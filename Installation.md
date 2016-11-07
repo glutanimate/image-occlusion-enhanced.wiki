@@ -14,7 +14,7 @@ Important note: *Image Occlusion Enhanced has recently undergone a major update 
 
 Please refer to the following tutorial video for a general overview of the topics covered in this Wiki section:
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+[![YouTube: Image Occlusion Enhanced for Anki - Installation](https://i.ytimg.com/vi/9g7TV5nWkXg/mqdefault.jpg)](https://www.youtube.com/watch?v=9g7TV5nWkXg)
 
 Please understand that some of the points in the video might be out of date. You will always find the most recent information in this Wiki.
 

@@ -49,7 +49,7 @@ Important note: *Image Occlusion Enhanced has recently undergone a major update 
 
 Please refer to the following tutorial video for a general overview of the topics covered in this Wiki section:
 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+[![YouTube: Image Occlusion Enhanced for Anki - The Editor](https://i.ytimg.com/vi/9WTVnc9ptQw/mqdefault.jpg)](https://www.youtube.com/watch?v=9WTVnc9ptQw)
 
 Please understand that some of the points in the video might be out of date. You will always find the most recent information in this Wiki.
 
@@ -95,7 +95,7 @@ So what should you use these fields for? Well, you can [customize and rename](Cu
 - *Footer*: appears both on the front and back of your cards. You could use this for hints, mnemonics, recall prompts, etc.
 - *Remarks* fields: Only appears on the back. Best suited for additional information, trivia, etc. Use this to nourish a big-picture understanding of the subject.
 - *Sources*: Only appears on the back. The best place to put references, links to your sources, lecturers etc. Very important if you ever want to go back and read up on the topic at hand.
-- *Extra 1* / *Extra 2*: Not assigned to the card template by default. These differ from the other field in that, by default, they are [skipped when editing a note](link to field skipping). They are a great way of adding information about a specific label to your notes.
+- *Extra 1* / *Extra 2*: Not assigned to the card template by default. These differ from the other field in that, by default, they are [skipped when editing a note](#adding-information-about-a-specific-label). They are a great way of adding information about a specific label to your notes.
 
 ### Syncing Fields between IO and Anki
 
