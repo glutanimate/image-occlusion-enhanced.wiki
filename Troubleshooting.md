@@ -1,5 +1,4 @@
-
-Important note: *Image Occlusion Enhanced has recently undergone a major update which means that most of the information provided in this Wiki only applies to the latest version. Please make sure to update your local add-on installation before proceeding.*
+Important note: *Image Occlusion Enhanced has recently undergone a major update which means that most of the information provided in this Wiki only applies to the latest version. Please make sure to update your local add-on installation and read [this section](Upgrading) before proceeding.*
 
 <!-- MarkdownTOC -->
 
@@ -119,7 +118,7 @@ To restore the original card template please do the following:
 }
 /* OCCLUSION CSS END */
 
-/* TEXT FIELD STYLES */
+/* OTHER STYLES */
 #io-header{
   font-size: 1.1em;
   margin-bottom: 0.2em;
@@ -133,10 +132,10 @@ To restore the original card template please do the following:
   font-style: italic;
 }
 
-/* the wrapper is needed to center the
-left-aligned blocks below it */
 
 #io-extra-wrapper{
+  /* the wrapper is needed to center the
+  left-aligned blocks below it */
   width: 80%;
   margin-left: auto;
   margin-right: auto;
@@ -160,6 +159,10 @@ left-aligned blocks below it */
   font-size: 1em;
 }
 
+#io-revl-btn {
+  font-size: 0.5em;
+}
+
 /* ADJUSTMENTS FOR MOBILE */
 
 .card .mobile, #content .mobile {
@@ -176,12 +179,23 @@ left-aligned blocks below it */
 
 ```html
 {{#Image}}
+<script>
+  // Toggle answer mask on clicking the image
+  var toggle = function() {
+    var amask = document.getElementById('io-overlay');
+    if (amask.style.display === 'block' || amask.style.display === '')
+      amask.style.display = 'none';
+    else
+      amask.style.display = 'block'
+  }
+</script>
 <div id="io-header">{{Header}}</div>
 <div id="io-wrapper">
   <div id="io-overlay">{{Answer Mask}}</div>
   <div id="io-original">{{Image}}</div>
 </div>
 {{#Footer}}<div id="io-footer">{{Footer}}</div>{{/Footer}}
+<button id="io-revl-btn" onclick="toggle();">Reveal All Masks</button>
 <div id="io-extra-wrapper">
   <div id="io-extra">
     {{#Remarks}}

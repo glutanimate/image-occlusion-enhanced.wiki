@@ -1,3 +1,5 @@
+Important note: *Image Occlusion Enhanced has recently undergone a major update which means that most of the information provided in this Wiki only applies to the latest version. Please make sure to update your local add-on installation and read [this section](Upgrading) before proceeding.*
+
 <!-- MarkdownTOC -->
 
 - [Adding Cards](#adding-cards)
@@ -15,31 +17,33 @@
 
 ### Video Tutorial
 
-Please refer to the following tutorial video for a general overview:
+Please refer to the following tutorial video for a general overview of the topics covered in this Wiki section:
 
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
 
-**Video Errata/Updates for Image Occlusion ≥1.0.0**
+Please understand that some of the points in the video might be out of date. You will always find the most recent information in this Wiki.
+
+**Video Errata for Image Occlusion ≥1.0.0**
 
 *Occlusion modes*
 
 - The *nonoverlapping* occlusion type is now called *Hide All, Reveal One*
-- The *overlapping* occlusion type is now called *Hide All, Reveal All*
+- The *overlapping* occlusion type is now called *Hide One, Reveal All*
 - A new occlusion type called *Hide All, Reveal All* is now available. Functionally this one sits between the other two in that it hides all masks on the front, but also reveals all of them on the back.
 
 *Changing the image*
 
-You can now switch to a different image right from the IO Editor dialog. So if you're adding a lot of IO notes in series you won't have to switch back between Anki and the IO window. The old method still works of course.
+You can now switch to a different image right from the IO Editor dialog. This won't clear any of your existing masks or field data, and is mostly meant as a quick way of switching to a different version of the same base image.
 
 ### General Instructions
 
-WIP
+`Work in progress`
 
 ## Editing Cards
 
 ### Video Tutorial
 
-As this is a new feature in version 1.0.0 of the add-on there is no video covering this topic, yet.
+As this is a new feature in v1.0.0 there is no video covering this topic, yet.
 
 ### General Instructions
 
@@ -108,28 +112,14 @@ If you click on the *Add New Cards* button while in *Editing Mode* a completely 
 
 ### Note Editing, the Media Collection, and Syncing
 
-Anki's default way of checking for updated media might lead to some unexpected behaviour when syncing. Here is how each kind of action will affect Anki:
+When editing existing notes, *Image Occlusion Enhanced* will modify the corresponding mask files in place. Anki's support for detecting modified media files is somewhat limited, so you might run into instances where your changes won't sync straight away. These issues normally resolve themselves as you add new media files to your collection. If they don't, you might have to perform a one-way sync to AnkiWeb.
 
-*Textual changes*
-
-Purely textual changes to your notes won't modify any of your media files and will sync without any hitch.
-
-*Modifications to existing masks*
-
-Modifications to your masks that don't create new shapes or delete existing ones will only update existing files in your media collection. Anki doesn't detect changes to these existing files as long as no new files are added or old ones removed. In practice this means that your modifications to existing shapes won't sync until you create new Image Occlusion notes or add other new images/files to Anki. 
-
-I am currently investigating the possibility of forcing a sync whenever IO masks are updated.
-
-*Modifications that create new masks*
-
-These will create new files in your media collection that will be synced as usual. Please note that the add-on does not remove obsolete mask files automatically. You will have to use Anki for this by going to *Tools* → *Check Media* and removing all unused entries there.
-
-*Modifications that delete existing masks*
-
-The same principle regarding unused files also applies here. Changes might only sync after performing a media check or after creating other Image Occlusions as elaborated above.
+Another important detail to remember is that AnkiDroid and AnkiMobile cache image files within a session. This means that changes you've synced might not appear until restarting the app.
 
 ### Performance Considerations
 
-While the general memory use of *Image Occlusion Enhanced* has been reduced significantly with version 1.0.0, the Editing mode is somewhat exempt from this. The core issue lies in the fact that Anki caches all image files by default. This means that changes to masks would usually not be visible without restarting Anki. The add-on works around this fact by manually forcing Anki to drop its image and web render cache. Unfortunately this seems to lead to about 10-15 MB of additional memory use with each editing session. I don't know if this is the typical behaviour or a bug, but this additional memory stacks up over time.
+Memory use in general has been significantly improved with v1.0.0 - with the exception of the editing feature. Here is why: 
 
-So depending on your system's capabilities, restarting Anki every now and then might be a good idea if you have to edit a lot of IO notes.
+Anki caches all image files by default, just like AnkiMobile and AnkiDroid do. The add-on works around this fact by forcing Anki to drop its image and web render cache after performing a mask edit. Unfortunately this seems to lead to about 10-15 MB of additional memory use with each successive editing session.
+
+I have yet to figure out how to prevent this. Until then restarting Anki every now and then might be a good idea on older machines if you edit IO notes frequently.

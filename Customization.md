@@ -1,15 +1,15 @@
-
-Important note: *Image Occlusion Enhanced has recently undergone a major update which means that most of the information provided in this Wiki only applies to the latest version. Please make sure to update your local add-on installation before proceeding.*
+Important note: *Image Occlusion Enhanced has recently undergone a major update which means that most of the information provided in this Wiki only applies to the latest version. Please make sure to update your local add-on installation and read [this section](Upgrading) before proceeding.*
 
 <!-- MarkdownTOC -->
 
 - [Options](#options)
 - [Customization outside of the Options dialog](#customization-outside-of-the-options-dialog)
-    - [Note type](#note-type)
-        - [Anki's 'Note Types' dialog](#ankis-note-types-dialog)
-        - [Anki's 'Fields' dialog](#ankis-fields-dialog)
-        - [Anki's "Cards" dialog](#ankis-cards-dialog)
-    - [Fixing a broken note type or template](#fixing-a-broken-note-type-or-template)
+  - [Note type](#note-type)
+    - [Anki's 'Note Types' dialog](#ankis-note-types-dialog)
+    - [Anki's 'Fields' dialog](#ankis-fields-dialog)
+    - [Anki's "Cards" dialog](#ankis-cards-dialog)
+  - [Fixing a broken note type or template](#fixing-a-broken-note-type-or-template)
+- [Complimentary Add-ons](#complimentary-add-ons)
 
 <!-- /MarkdownTOC -->
 
@@ -39,7 +39,7 @@ Please note that this only applies to the default fields. Any fields you add man
 
 **Miscellaneous Settings**
 
-- List of hidden fields: You can enter a comma-separated list of the fields you would like to ignore when editing a note. This will make the provided fields note-specific, meaning that you can use them to add information about each occluded item individually.
+- *List of hidden fields*: You can enter a comma-separated list of the fields you would like to ignore when editing a note. This will make the provided fields note-specific, meaning that you can use them to add information about each occluded item individually.
 
     A sample list could look like this: `Remarks,Extra 1,Extra 2`. If you've customized your field names please make sure to use the modified name for this list. This list also works for any additional fields you might have added to your note type.
 
@@ -87,13 +87,13 @@ Customization of these fields outside the add-on options dialog is limited:
 
 *Things you can do*
 
-- Rearrange the fields: This is possible, but you should always keep the `ID (hidden)` field in the first position. The field is hidden by default anyway, so there really should be no need for you to rearrange it, but here is a more detailed explanation of why moving this field is a bad idea:
-    + The ID field contains a unique number that is used to identify each note and correlate it to its siblings. Having this set as your first field will prevent Anki from marking your notes as duplicates (as other fields like the `Header` or `Image` might be identical across different notes)
-    + A valid ID field is a prerequisite for editing existing notes. If you modify the field by accident you might lose the ability to edit your cards. For that reason the add-on will try to hide the field, but this only works if the ID field is the first field.
 - Change the editing font and all other field-specific options such as:
     + *Sort by this field in the browser*
     + *Remember last input*
     + *Reverse text direction*
+- Rearrange the fields: This is possible, but you should always keep the `ID (hidden)` field in the first position. The field is hidden by default anyway, so there really should be no need for you to rearrange it, but here is a more detailed explanation of why moving this field is a bad idea:
+    + The ID field contains a unique number that is used to identify each note and correlate it to its siblings. Having this set as your first field will prevent Anki from marking your notes as duplicates (as other fields like the `Header` or `Image` might be identical across different notes)
+    + A valid ID field is a prerequisite for editing existing notes. If you modify the field by accident you might lose the ability to edit your cards. For that reason the add-on will try to hide the field, but this only works if the ID field is the first field.
 
 *Things you can't do*
 
@@ -103,13 +103,7 @@ Customization of these fields outside the add-on options dialog is limited:
 
 **Custom Fields**
 
-From version 1.0 and up the add-on fully supports custom fields. You can add as many fields to the note type as you want, and rearrange and rename them in any way you wish. For ease of access your custom fields will appear next to all other fields in the IO Editor.
-
-**Setting up two-way sync between Anki's Editor and the IO Editor**
-
-The add-on provides a way to sync a defined list of fields between Anki's regular Editor window and the IO Editor. This can be useful when regularly switching between note types that use identical fields. For instance, if you have a basic note type with a `Sources` field you might want the IO Editor to use the last value of that field in Anki and vice-versa.
-
-This option is inactive by default, but you can enable it for a specific field by setting the *Remember last input* option from Anki's "Fields" dialog.
+From version 1.0 and up the add-on fully supports custom fields. You can add as many fields to the note type as you want, and rearrange and rename them in any way you wish. For ease of access, your custom fields will always appear next to all other fields in the IO Editor.
 
 #### Anki's "Cards" dialog
 
@@ -154,3 +148,10 @@ These are various styling tweaks for the Image Occlusion card template, some of 
 ### Fixing a broken note type or template
 
 If you run into any issues after modifying your note type or template you can try restoring it to default by following the instructions on the [Troubleshooting](Troubleshooting#resetting-note-type-and-template-to-the-defaults) page.
+
+## Complimentary Add-ons
+
+Here's a list of complimentary add-ons for Anki that you might find to be useful when working with IO:
+
+- [Frozen Fields add-on](https://ankiweb.net/shared/info/516643804): Allows you to change the sticky fields setting on the fly. Compatible with IO's two-way field sync.
+- [Maximum Images Height in Card Editor](https://ankiweb.net/shared/info/516643804): Sets a maximum image height for all images in the browser and "edit current" card editor. This makes it easier to get a quick overview of each IO card.
