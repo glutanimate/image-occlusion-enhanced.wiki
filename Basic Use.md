@@ -19,7 +19,7 @@ Important note: *Image Occlusion Enhanced has recently undergone a major update 
 
 Please refer to the following tutorial video for a general overview of the topics covered in this Wiki section:
 
-[![YouTube: Image Occlusion Enhanced for Anki - Usage](https://img.youtube.com/vi/5APyACWQ1Z4/0.jpg)](https://www.youtube.com/watch?v=5APyACWQ1Z4)
+[![YouTube: Image Occlusion Enhanced for Anki - Usage](https://i.ytimg.com/vi/5APyACWQ1Z4/mqdefault.jpg)](https://www.youtube.com/watch?v=5APyACWQ1Z4)
 
 Please understand that some of the points in the video might be out of date. You will always find the most recent information in this Wiki.
 
