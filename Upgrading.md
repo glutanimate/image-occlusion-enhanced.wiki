@@ -3,6 +3,8 @@
 - [Upgrading From an Earlier IO Enhanced Release](#upgrading-from-an-earlier-io-enhanced-release)
     - [Overview of Important Changes](#overview-of-important-changes)
     - [Updating Old Notes](#updating-old-notes)
+        - [Changing The Note Type](#changing-the-note-type)
+        - [Making Your Notes Editable](#making-your-notes-editable)
 
 <!-- /MarkdownTOC -->
 
@@ -38,7 +40,7 @@ You can continue using and reviewing older IO notes in your collection as before
 
 -----
 
-*Changing The Note Type*
+#### Changing The Note Type
 
 Your older IO notes will be using either of the following note types: "Image Q/A 2.0" or "Image Q/A 2.0 Enhanced". In order to prepare them for the next step you will first have to switch them over to the new "Image Occlusion Enhanced" note type. For this we will use Anki's inbuild Change Note Type feature:
 
@@ -77,7 +79,7 @@ Your older IO notes will be using either of the following note types: "Image Q/A
 
 Make sure to check if your notes have been converted correctly. If not, you might be able to undo your changes by going to *Edit* → *Undo*. This will only work for the last action in the browser. If you've modified anything in the meantime, undoing the note type change won't work anymore.
 
-*Make Your Notes Editable*
+#### Making Your Notes Editable
 
 Changing your notes to the note type alone is not enough to make them editable. The editing feature needs a number of fields set up correctly to work properly. The add-on offers an **experimental** feature to do this, but please read the following carefully before proceeding:
 
