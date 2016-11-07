@@ -81,11 +81,15 @@ Make sure to check if your notes have been converted correctly. If not, you migh
 
 #### Making Your Notes Editable
 
-Changing your notes to the note type alone is not enough to make them editable. The editing feature needs a number of fields set up correctly to work properly. The add-on offers an **experimental** feature to do this, but please read the following carefully before proceeding:
+Changing your notes to the new note type alone is not enough to make them editable. The editing feature needs a few fields set up in a very specific way to work properly. *Image Occlusion Enhanced* comes with an note converter that can do this automatically. However, this is an **experimental** feature. The following caveats apply:
+
+----
 
 There is no guarantee that this feature will actually succeed in updating your notes properly. To convert legacy notes the add-on will have to make a few assumptions which in some rare instances might turn out to be wrong and lead to broken notes. Notes that can't be parsed for the information needed to convert into an editable state (e.g. a valid "Original Mask" field) will usually be skipped by the add-on, but there might be some corner cases where that won't work
 
 A checkpoint will be set to revert to if needed, but even with that safety measure in place you should still only use this function if you know what you are doing.
+
+----
 
 Still want to proceed? Here is how you can invoke the note converter:
 
