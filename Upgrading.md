@@ -73,7 +73,7 @@ Your older IO notes will be using either of the following note types: "Image Q/A
     - Footer: Footer
 
 7. Double-check if everything is set up correctly
-8. Click OḰ
+8. Click OK
 
 Make sure to check if your notes have been converted correctly. If not, you might be able to undo your changes by going to *Edit* → *Undo*. This will only work for the last action in the browser. If you've modified anything in the meantime, undoing the note type change won't work anymore.
 
