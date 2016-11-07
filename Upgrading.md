@@ -32,7 +32,11 @@ You can now switch to a different image right from the IO Editor dialog. This wo
 
 You can continue using and reviewing older IO notes in your collection as before, but if you want to use the new editing feature on them you will have to migrate them to the new note type. Here are the step-by-step instructions you will have to follow:
 
-**WARNING**: Please read the following steps carefully. Choosing the wrong options might lead to losing your notes or modifying them irreversibly. Please create a backup of your note collection before proceeding.
+-----
+
+**WARNING**: Please read the following steps carefully. Choosing the wrong options might lead to you losing your notes or modifying them destructively. Please create a backup of your note collection before proceeding.
+
+-----
 
 *Changing The Note Type*
 
