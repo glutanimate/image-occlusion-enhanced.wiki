@@ -155,7 +155,7 @@ If you run into any issues after modifying your note type or template you can tr
 
 ## Complementary Add-ons
 
-Here's a list of complimentary add-ons for Anki that you might find to be useful when working with IO:
+Here's a list of complementary add-ons for Anki that could be useful when working with IO:
 
-- [Frozen Fields add-on](https://ankiweb.net/shared/info/516643804): Allows you to change the sticky fields setting on the fly. Compatible with IO's two-way field sync.
-- [Maximum Images Height in Card Editor](https://ankiweb.net/shared/info/229181581): Sets a maximum image height for all images in the browser and "edit current" card editor. This makes it easier to get a quick overview of each IO card.
+- [Frozen Fields](https://ankiweb.net/shared/info/516643804): Allows you to mark fields as 'sticky' on the fly. Compatible with IO's two-way field sync.
+- [Maximum Images Height in Card Editor](https://ankiweb.net/shared/info/229181581): Sets a maximum image height for all images in the browser and note editor. This should make it easier to get a quick overview of each IO note.
