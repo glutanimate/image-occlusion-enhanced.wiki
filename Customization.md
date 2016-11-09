@@ -19,7 +19,7 @@ Important note: *Image Occlusion Enhanced has recently undergone a major update 
 
 ![Screenshot of IO Options](https://github.com/Glutanimate/image-occlusion-enhanced/blob/master/screenshots/screenshot-io-options.png?raw=true)
 
-Clicking on *Ok* will apply the settings. Hitting *Close* or closing the window will dismiss your changes. You can revert to the default options by clicking on *Restore Defaults* and confirming with *Ok*.
+Clicking on *Ok* will apply the settings. Hitting *Close* or closing the window will dismiss your changes. You can revert to the default options by clicking on *Restore Defaults* and confirming with *OK*.
 
 The following options are available:
 
@@ -43,9 +43,11 @@ Please note that this only applies to the default fields. Any fields you add man
 
 **Miscellaneous Settings**
 
-- *List of hidden fields*: You can enter a comma-separated list of the fields you would like to ignore when editing a note. This will make the provided fields note-specific, meaning that you can use them to add information about each occluded item individually.
+*List of hidden fields*
 
-    A sample list could look like this: `Remarks,Extra 1,Extra 2`. If you've customized your field names please make sure to use the modified name for this list. This list also works for any additional fields you might have added to your note type.
+Comma-separated list of fields you would like to ignore when editing notes. If you add a field to this list it will be marked as note-specific, meaning that you can only edit it on a per-note basis.
+
+A sample list could look like this: `Remarks,Extra 1,Extra 2`. If you've customized your field names please make sure to use the modified name for this list. This list also works for any additional fields you might have added to your note type.
 
 ## Customization outside of the Options dialog
 
@@ -57,8 +59,8 @@ There are only a limited number of settings you can customize about the *Image O
 
 *Things you can do*
 
-- Customize the Fields (see below)
-- Customize the Cards (see below)
+- Customize Fields (see below)
+- Customize Cards (see below)
 - Customize all LaTeX settings under "Options"
 
 *Things you can't do*
@@ -107,7 +109,7 @@ Customization of these fields outside the add-on options dialog is limited:
 
 **Custom Fields**
 
-From version 1.0 and up the add-on fully supports custom fields. You can add as many fields to the note type as you want, and rearrange and rename them in any way you wish. For ease of access, your custom fields will always appear next to all other fields in the IO Editor.
+From version 1.0 and up the add-on fully supports custom fields. You can add as many fields to the note type as you want, and rearrange and rename them in any way you wish. Your custom fields will appear next to all other fields in the IO Editor.
 
 #### Anki's "Cards" dialog
 

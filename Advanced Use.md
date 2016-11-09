@@ -6,7 +6,7 @@ Important note: *Image Occlusion Enhanced has recently undergone a major update 
     - [Hotkeys](#hotkeys)
 - [The Masks Editor](#the-masks-editor)
     - [Video Tutorial](#video-tutorial)
-    - [Hotkeys](#hotkeys-1)
+    - [Controls](#controls)
     - [Grouping Items](#grouping-items)
     - [Custom Labels](#custom-labels)
     - [Shape Variety](#shape-variety)
@@ -26,8 +26,8 @@ Important note: *Image Occlusion Enhanced has recently undergone a major update 
 - <kbd>Alt</kbd> + <kbd>M</kbd>: Switch focus to Masks Editor
 - <kbd>Alt</kbd> + <kbd>F</kbd>: Switch focus to Fields Tab
 - <kbd>Ctrl</kbd> + <kbd>Tab</kbd>: Switch Tabs
-- <kbd>Ctrl</kbd> + <kbd>1..9</kbd>: Focus field 1..9 respectively
-- <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>: Focus Tags
+- <kbd>Ctrl</kbd> + <kbd>1..9</kbd>: Focus fields 1..9 respectively
+- <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>T</kbd>: Focus tags entry
 - <kbd>Ctrl</kbd> + <kbd>R</kbd>: Reset all fields aside from sticky fields
 - <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>R</kbd>: Reset all fields
 - <kbd>Alt</kbd> + <kbd>I</kbd>: Change image
@@ -42,44 +42,54 @@ Important note: *Image Occlusion Enhanced has recently undergone a major update 
 **Editing Mode**
 
 - <kbd>Alt</kbd> + <kbd>E</kbd> or <kbd>Ctrl</kbd> + <kbd>Return</kbd>: Edit Cards
-- <kbd>Alt</kbd> + <kbd>A</kbd> or <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Return</kbd>: Add New Cards
+- <kbd>Alt</kbd> + <kbd>A</kbd>: Add New Cards
 
 ## The Masks Editor
 
 ### Video Tutorial
 
-Please refer to the following tutorial video for a general overview of the topics covered in this Wiki section:
+You can refer to the following tutorial video for a general overview of the topics covered in this Wiki section:
 
 [![YouTube: Image Occlusion Enhanced for Anki - The Editor](https://i.ytimg.com/vi/9WTVnc9ptQw/mqdefault.jpg)](https://www.youtube.com/watch?v=9WTVnc9ptQw)
 
 Please understand that some of the points in the video might be out of date. You will always find the most recent information in this Wiki.
 
-### Hotkeys
+### Controls
 
-- hold down <kbd>Shift</kbd> while clicking to select multiple shapes
+- Hold down <kbd>Shift</kbd> while clicking to select multiple shapes
+- When the selection tool (<kbd>S</kbd>) is active: click the <kbd>LMB</kbd> and drag your mouse to select multiple shapes
 - <kbd>G</kbd> to group items
 - <kbd>A</kbd> to select all items in the current layer
 - <kbd>S</kbd> for the selection tool
 - <kbd>R</kbd> for the rectangle tool
 - <kbd>E</kbd> for the ellipse tool
+- <kbd>P</kbd> for the path tool
 - <kbd>V</kbd> for the line tool
 - <kbd>T</kbd> for the text tool
-- <kbd>F</kbd> or <kbd>Ctrl + F</kbd> to fit the image to the canvas
-- <kbd>CTRL+Z/Y</kbd> to undo/redo
+- <kbd>N</kbd> to reset the canvas, deleting all masks and labels
+- <kbd>F</kbd> or <kbd>Ctrl</kbd> + <kbd>F</kbd> to fit the image to the canvas
+- <kbd>CTRL</kbd> + <kbd>Z/Y</kbd> to undo/redo
 - <kbd>X</kbd> to show the layers side panel
 
 ### Grouping Items
 
+In some cases you might want to occlude multiple labels at once. This is where grouping comes into play:
 
+1. Select the items you want group together
+2. Press the <kbd>G</kbd> key
+
+The selected items should now form a single mask.
+
+To ungroup items simply repeat the steps above on a grouped mask
 
 ### Custom Labels
 
 You can use the *Layers* dialog to create custom labels:
 
-- click on the right-sided labels side pane in the Masks Editor; a panel with all active layers will appear
-- select the *Labels* layer by left-clicking on it in the labels list
-- anything you draw while this layer is active will appear above your picture, but below the occluding shapes
-- when you want to draw the occlusion masks again, simply re-select the *Shapes* layer
+1. Click on the right-sided labels side pane in the Masks Editor; a panel with all active layers will appear
+2. Select the *Labels* layer by left-clicking on it in the labels list
+3. Anything you draw while this layer is active will appear above your image, but below the occlusion mask
+4. When you're done simply re-select the *Masks* layer to go back to drawing masks
 
 ### Shape Variety
 
@@ -100,7 +110,7 @@ So what should you use these fields for? Well, you can [customize and rename](Cu
 - *Footer*: appears both on the front and back of your cards. You could use this for hints, mnemonics, recall prompts, etc.
 - *Remarks* fields: Only appears on the back. Best suited for additional information, trivia, etc. Use this to nourish a big-picture understanding of the subject.
 - *Sources*: Only appears on the back. The best place to put references, links to your sources, lecturers etc. Very important if you ever want to go back and read up on the topic at hand.
-- *Extra 1* / *Extra 2*: Not assigned to the card template by default. These differ from the other field in that, by default, they are [skipped when editing a note](#adding-information-about-a-specific-label). They are a great way of adding information about a specific label to your notes.
+- *Extra 1* / *Extra 2*: These are card-specific and can be used to [add information about a specific label](#adding-information-about-a-specific-label).
 
 ### Syncing Fields between IO and Anki
 
@@ -110,6 +120,6 @@ This option is inactive by default, but you can enable it for a specific field b
 
 ### Adding Information about a Specific Label
 
-By default, all fields aside from *Extra 1* and *Extra 2* fields will be available for batch-modifications in Editing mode. This means that changes to these fields will be synced across all sibling IO notes. Any note-specific content will be overwritten.
+By default, all fields aside from *Extra 1* and *Extra 2* are available for batch-modifications in Editing mode. Changes to these fields will be synced across all sibling IO notes. Any note-specific content will be overwritten.
 
 You can exclude fields from this by setting them to be ignored in Editing mode. For detailed instructions on how to do this, check out the *Miscellaneous Settings* section of the [Options Wiki](Customization#options).

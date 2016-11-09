@@ -1,4 +1,4 @@
-Important note: *Image Occlusion Enhanced has recently undergone a major update which means that most of the information provided in this Wiki only applies to the latest version. Please make sure to update your local add-on installation before proceeding.*
+Important note: *Image Occlusion Enhanced has recently undergone a major update which means that most of the information provided in this Wiki only applies to the latest version. Please make sure to update your local add-on installation and read [this section](Upgrading) before proceeding.*
 
 <!-- MarkdownTOC -->
 
@@ -12,7 +12,7 @@ Important note: *Image Occlusion Enhanced has recently undergone a major update 
 
 ## Video Tutorial
 
-Please refer to the following tutorial video for a general overview of the topics covered in this Wiki section:
+You can refer to the following tutorial video for a general overview of the topics covered in this Wiki section:
 
 [![YouTube: Image Occlusion Enhanced for Anki - Installation](https://i.ytimg.com/vi/9g7TV5nWkXg/mqdefault.jpg)](https://www.youtube.com/watch?v=9g7TV5nWkXg)
 

@@ -17,7 +17,7 @@ Important note: *Image Occlusion Enhanced has recently undergone a major update 
 
 ### Video Tutorial
 
-Please refer to the following tutorial video for a general overview of the topics covered in this Wiki section:
+You can refer to the following tutorial video for a general overview of the topics covered in this Wiki section:
 
 [![YouTube: Image Occlusion Enhanced for Anki - Usage](https://i.ytimg.com/vi/5APyACWQ1Z4/mqdefault.jpg)](https://www.youtube.com/watch?v=5APyACWQ1Z4)
 
@@ -49,7 +49,7 @@ As this is a new feature in v1.0.0 there is no video covering this topic, yet.
 
 **Launching IO in Editing Mode**
 
-You can invoke IO's Editing mode by clicking on the IO button in Anki's browser or when editing a note from the Reviewer. Notes will only be editable if they fulfill all of the following criteria:
+You can invoke IO's Editing mode by clicking on the IO button in Anki's browser or the editing window. Notes will only be available for editing if they fulfill all of the following criteria:
 
 - Correct note type, i.e. *Image Occlusion Enhanced*
 - A valid *ID (Hidden)* field
@@ -78,7 +78,7 @@ Modifications to these fields might break your notes and/or make them uneditable
 
 ----------
 
-**Important**: Actions performed in Image Occlusion's *Editing Mode* cannot be easily undone, so please make sure to check your changes twice before applying them.
+**Warning**: Actions performed in Image Occlusion's *Editing Mode* cannot be easily undone, so please make sure to check your changes twice before applying them.
 
 The only exception to this are purely textual changes to fields like the header or footer of your notes. These can be fully reverted by using Ctrl+Z in the Browser or Reviewer view.
 
@@ -86,7 +86,7 @@ The only exception to this are purely textual changes to fields like the header 
 
 *Fields and Tags*
 
-This works as you would expect. Any changes to the entry fields will be applied to all sibling notes. If you want to exempt a specific field from being globally editable you can add it to the list of hidden fields in IO's [Options dialog](Customization#options).
+This works as you would expect. Any changes to the entry fields will be applied to all sibling notes. If you want to exempt a specific field from being globally editable you can add it to the list of hidden fields in the [Options dialog](Customization#options).
 
 *Masks*
 
@@ -96,15 +96,15 @@ New groups of existing shapes are treated as new shapes, each generating a new c
 
 *Occlusion Type*
 
-The add-on will use the original occlusion type by default. You can change this by using the drop-down box on the bottom left. 
+The add-on will use the original occlusion type by default. You can change this by using the drop-down box on the bottom. 
 
 *Image*
 
-Use the *Change Image* button on the bottom left to change the image. If the new image is bigger or smaller than the old one please make sure that your shapes don't end up outside of the canvas area. Otherwise cards with empty masks will be generated.
+Use the *Change Image* button on the bottom left to change the image. Please make sure that your shapes don't end up outside of the canvas area when switching to a smaller image. Otherwise cards with empty masks will be generated.
 
 *Deck*
 
-The Deck Selector only works for the *Add New Cards* button (see below). Please use Anki's Browser for changing the deck, as you would with any other type of note.
+The Deck Selector only applies for the *Add New Cards* button (see below). Please use Anki's Browser for changing the deck, as you would with any other type of note.
 
 **Creating New Note Batches**
 
@@ -118,8 +118,4 @@ Another important detail to remember is that AnkiDroid and AnkiMobile cache imag
 
 ### Performance Considerations
 
-Memory use in general has been significantly improved with v1.0.0 - with the exception of the editing feature. Here is why: 
-
-Anki caches all image files by default, just like AnkiMobile and AnkiDroid do. The add-on works around this fact by forcing Anki to drop its image and web render cache after performing a mask edit. Unfortunately this seems to lead to about 10-15 MB of additional memory use with each successive editing session.
-
-I have yet to figure out how to prevent this. Until then restarting Anki every now and then might be a good idea on older machines if you edit IO notes frequently.
+Unlike creating new IO cards, each successive note editing session will increase Anki's memory usage by about 10-15 MB. This has to do with limitations surrounding the image and web cache of the graphical toolkit Anki is built on. Until I have figured out a way to prevent this, you might want to restart Anki every now and then when editing a lot of IO cards.
