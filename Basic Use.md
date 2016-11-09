@@ -63,7 +63,7 @@ Please see [here](Upgrading#updating-old-notes) for instructions on how to conve
 
 *General Principle*
 
-When editing a single note, all changes to the fields or masks will be propagated to all notes that were created alongside the current note when the note generation button was clicked ("sibling notes"). For changes specific to a single card, i.e. a single occluded item, you will have to use Anki's regular editing screens.
+When editing a single note, your changes will be propagated to all notes that were created alongside the current one when the note generation button was clicked (we call these "sibling notes"). For changes specific to a single card, i.e. a single occluded item, you will have to use Anki's regular editing screens.
 
 ----------
 
@@ -96,7 +96,7 @@ New groups of existing shapes are treated as new shapes, each generating a new c
 
 *Occlusion Type*
 
-The add-on will use the original occlusion type by default. You can change this by using the dropdown box on the bottom left. 
+The add-on will use the original occlusion type by default. You can change this by using the drop-down box on the bottom left. 
 
 *Image*
 

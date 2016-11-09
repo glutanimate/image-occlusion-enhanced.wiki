@@ -9,7 +9,7 @@ Important note: *Image Occlusion Enhanced has recently undergone a major update 
     - [Anki's 'Fields' dialog](#ankis-fields-dialog)
     - [Anki's "Cards" dialog](#ankis-cards-dialog)
   - [Fixing a broken note type or template](#fixing-a-broken-note-type-or-template)
-- [Complimentary Add-ons](#complimentary-add-ons)
+- [Complementary Add-ons](#complementary-add-ons)
 
 <!-- /MarkdownTOC -->
 
@@ -149,9 +149,9 @@ These are various styling tweaks for the Image Occlusion card template, some of 
 
 If you run into any issues after modifying your note type or template you can try restoring it to default by following the instructions on the [Troubleshooting](Troubleshooting#resetting-note-type-and-template-to-the-defaults) page.
 
-## Complimentary Add-ons
+## Complementary Add-ons
 
 Here's a list of complimentary add-ons for Anki that you might find to be useful when working with IO:
 
 - [Frozen Fields add-on](https://ankiweb.net/shared/info/516643804): Allows you to change the sticky fields setting on the fly. Compatible with IO's two-way field sync.
-- [Maximum Images Height in Card Editor](https://ankiweb.net/shared/info/516643804): Sets a maximum image height for all images in the browser and "edit current" card editor. This makes it easier to get a quick overview of each IO card.
+- [Maximum Images Height in Card Editor](https://ankiweb.net/shared/info/229181581): Sets a maximum image height for all images in the browser and "edit current" card editor. This makes it easier to get a quick overview of each IO card.

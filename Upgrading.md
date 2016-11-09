@@ -5,6 +5,7 @@
     - [Updating Old Notes](#updating-old-notes)
         - [Changing The Note Type](#changing-the-note-type)
         - [Making Your Notes Editable](#making-your-notes-editable)
+        - [Skipped Notes](#skipped-notes)
 
 <!-- /MarkdownTOC -->
 
@@ -17,6 +18,12 @@
 You can now edit existing IO notes. Please make sure to familiarize yourself with the [Wiki section on Editing](Basic use#editing-cards) before using this feature.
 
 IO notes that were created with earlier versions of Image Occlusion will first have to be upgraded to the new note type before using the Editing feature. This is explained in more detail [below](#updating-old-notes).
+
+-----
+
+**Important:** When editing a single IO note you're also editing all the others that were created at the same time. Changes to individual notes (e.g. custom remarks) *will* get overwritten if you edit one of the sibling notes in a set. See here for more information: [Adding Information About a Specific Label](Advanced Use#adding-information-about-a-specific-label).
+
+----
 
 *Occlusion Modes*
 
@@ -36,23 +43,21 @@ You can continue using and reviewing older IO notes in your collection as before
 
 -----
 
-**WARNING**: Please read the following steps carefully. Choosing the wrong options might lead to you losing your notes or modifying them destructively. Please create a backup of your note collection before proceeding.
+**WARNING**: Please read the following steps carefully. Choosing the wrong options might lead to you losing your notes or modifying them destructively. Please create a backup of your note collection before proceeding. Try to familiarize yourself with the instructions by first trying them out on a smaller batch of notes. Only then proceed with larger collections.
 
 -----
 
 #### Changing The Note Type
 
-Your older IO notes will be using either of the following note types: "Image Q/A 2.0" or "Image Q/A 2.0 Enhanced". In order to prepare them for the next step you will first have to switch them over to the new "Image Occlusion Enhanced" note type. For this we will use Anki's inbuild Change Note Type feature:
+Your older IO notes will be using either of the following note types: "Image Q/A 2.0" or "Image Q/A 2.0 Enhanced". In order to prepare them for the next step you will first have to switch them over to the new "Image Occlusion Enhanced" note type. For this we will use Anki's inbuilt Change Note Type feature:
 
 1. Head to the card browser
 2. Select the notes you want to upgrade
 3. Go to *Tools* → *Change Note Type*
 4. Set the following options in the dialog that appears next:
-
     - New note type: *Image Occlusion Enhanced*
     - Change card to: *IO Card*
 5. If the notes you've selected are "Image Q/A 2.0 Enhanced" notes, use the following field assignment settings:
-
     - Question: Question Mask
     - Answer: Answer Mask
     - SVG: Original Mask
@@ -64,16 +69,13 @@ Your older IO notes will be using either of the following note types: "Image Q/A
     - TempField3: Nothing (or one of the Extra fields, if you've used this in the past)
     - TempField4: Nothing (or one of the Extra fields, if you've used this in the past)
     - TempField5: Nothing (or one of the Extra fields, if you've used this in the past)
-
 6. If the notes you've selected are "Image Q/A 2.0" notes, use the following field assignment settings, instead:
-
     - Question: Question Mask
     - Answer: Answer Mask
     - SVG: Original Mask
     - Original Image: Image
     - Header: Header
     - Footer: Footer
-
 7. Double-check if everything is set up correctly
 8. Click OK
 
@@ -97,4 +99,12 @@ Still want to proceed? Here is how you can invoke the note converter:
 2. Go to *Tools* → *Convert to Editable IO Enhanced Notes*
 3. Read the description carefully again, then click "Yes"
 
-Your notes should now be editable. You can confirm this by clicking on the IO button in the browser view.
+The note converter will now process all selected notes. This can take a while depending on the number of notes selected. A tooltip will notify you when the conversion is done. Notes that have been successfully converted will be tagged with `.io-converted`, so that you can tell them apart from unconverted notes. Feel free to remove this tag as soon as you don't need it anymore.
+
+#### Skipped Notes
+
+The note converter will sometimes skip specific notes. This can occur for a variety of reasons:
+
+- Wrong note type: Only notes with the *Image Occlusion Enhanced* note type will be converted
+- Notes that have been processed before: Editable notes will be skipped
+- Notes that can't be parsed: Some of your notes might have been modified in a way that makes them unparsable for the note converter. This usually happens if you modify or delete the contents of the Masks fields

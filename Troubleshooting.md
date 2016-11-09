@@ -245,7 +245,7 @@ Probably an issue with your local Image Occlusion note type. Please try [restori
 
 ### The Masks Editor won't appear
 
-If you're using Windows this might be because of special characters in your Windows user name. Some users have been able to fix this succesfully by changing their Anki profile location and/or switching to a different Windows user name:
+If you're using Windows this might be because of special characters in your Windows user name. Some users have been able to fix this successfully by changing their Anki profile location and/or switching to a different Windows user name:
 
 https://anki.tenderapp.com/discussions/add-ons/7636-image-occlusion
 

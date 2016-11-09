@@ -81,7 +81,7 @@ You can use the *Layers* dialog to create custom labels:
 It doesn't always have to be rectangles and lines. There are quite a few more advanced shapes available in the mask editor's arsenal:
 
 - *Arrows*: Draw a line using the line tool and select it. A drop-down box labeled *arrows* should appear in the top bar. Choose the arrow head you want or use the *markers* tool beside it for a larger variety of decorations
-- *Shape Library*: Click on the cylinder-like tool in the toolpane. A drawer with a variety of predefined shapes will appear. You can use any of these to draw your masks or labels.
+- *Shape Library*: Click on the cylinder-like tool in the tools pane. A drawer with a variety of predefined shapes will appear. You can use any of these to draw your masks or labels.
 
 ## The Fields Tab
 
@@ -101,10 +101,10 @@ So what should you use these fields for? Well, you can [customize and rename](Cu
 
 The add-on provides a way to sync a defined list of fields between Anki's regular Editor window and the IO Editor. This can be useful when regularly switching between note types that use identical fields. For instance, if you have a basic note type with a `Sources` field you might want the IO Editor to use the last value of that field in Anki and vice-versa.
 
-This option is inactive by default, but you can enable it for a specific field by setting the *Remember last input* option for that field from Anki's "Fields" dialog. Alternatively you can use the [Frozen Fields](https://ankiweb.net/shared/info/516643804) plugin to change this setting on the fly.
+This option is inactive by default, but you can enable it for a specific field by setting the *Remember last input* option for that field from Anki's "Fields" dialog. Alternatively you can use the [Frozen Fields](https://ankiweb.net/shared/info/516643804) add-on to change this setting on the fly.
 
 ### Adding Information about a Specific Label
 
 By default, all fields aside from *Extra 1* and *Extra 2* fields will be available for batch-modifications in Editing mode. This means that changes to these fields will be synced across all sibling IO notes. Any note-specific content will be overwritten.
 
-You can exclude fields from this by setting them to be ignored in Editing mode. For detailed instructions on how to do this, check out the *Miscellaneuos Settings* section of the [Options Wiki](Customization#options).
+You can exclude fields from this by setting them to be ignored in Editing mode. For detailed instructions on how to do this, check out the *Miscellaneous Settings* section of the [Options Wiki](Customization#options).
