@@ -7,6 +7,7 @@ Important note: *Image Occlusion Enhanced has recently undergone a major update 
 - [The Masks Editor](#the-masks-editor)
     - [Video Tutorial](#video-tutorial)
     - [Hotkeys](#hotkeys-1)
+    - [Grouping Items](#grouping-items)
     - [Custom Labels](#custom-labels)
     - [Shape Variety](#shape-variety)
 - [The Fields Tab](#the-fields-tab)
@@ -66,6 +67,10 @@ Please understand that some of the points in the video might be out of date. You
 - <kbd>F</kbd> or <kbd>Ctrl + F</kbd> to fit the image to the canvas
 - <kbd>CTRL+Z/Y</kbd> to undo/redo
 - <kbd>X</kbd> to show the layers side panel
+
+### Grouping Items
+
+
 
 ### Custom Labels
 

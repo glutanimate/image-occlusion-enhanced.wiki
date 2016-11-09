@@ -13,7 +13,7 @@
 
 ### Overview of Important Changes
 
-*Note Editing*
+**Note Editing**
 
 You can now edit existing IO notes. Please make sure to familiarize yourself with the [Wiki section on Editing](Basic use#editing-cards) before using this feature.
 
@@ -25,13 +25,13 @@ IO notes that were created with earlier versions of Image Occlusion will first h
 
 ----
 
-*Occlusion Modes*
+**Occlusion Modes**
 
 - The *nonoverlapping* occlusion type is now called *Hide All, Reveal One*
 - The *overlapping* occlusion type is now called *Hide One, Reveal All*
 - A new occlusion type called *Hide All, Reveal All* is now available. Functionally this one sits between the other two in that it hides all masks on the front, but also reveals all of them on the back.
 
-*Image Changing Button*
+**Image Changing Button**
 
 You can now switch to a different image right from the IO Editor dialog. This won't clear any of your existing masks or field data, and is mostly meant as a quick way of switching to a different version of the same base image.
 
