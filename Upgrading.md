@@ -1,6 +1,7 @@
 <!-- MarkdownTOC -->
 
 - [Upgrading From an Earlier IO Enhanced Release](#upgrading-from-an-earlier-io-enhanced-release)
+    - [Installation](#installation)
     - [Overview of Important Workflow Changes](#overview-of-important-workflow-changes)
     - [Updating Old Notes](#updating-old-notes)
         - [Changing The Note Type](#changing-the-note-type)
@@ -10,6 +11,12 @@
 <!-- /MarkdownTOC -->
 
 ## Upgrading From an Earlier IO Enhanced Release
+
+### Installation
+
+*Image Occlusion Enhanced* uses a different folder structure now. Previous versions of Image Occlusion, including earlier releases of IO Enhanced, will have to be removed before installing version 1.0.0.
+
+To remove an earlier release, go to *Tools* → *Add-ons* → *Image Occlusion 2* and click *Delete...*. Restart Anki and then proceed with the [general installation instructions](Installation) for the add-on.
 
 ### Overview of Important Workflow Changes
 
