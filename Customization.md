@@ -17,7 +17,7 @@ Important note: *Image Occlusion Enhanced has recently undergone a major update 
 
 *Image Occlusion Enhanced* comes with a simple Options menu which you can access from Anki's main screen by going to *Tools* → *Image Occlusion Enhanced Options*:
 
-![Screenshot of IO Options](https://github.com/Glutanimate/image-occlusion-enhanced/blob/master/screenshots/screenshot-io-options?raw=true)
+![Screenshot of IO Options](https://github.com/Glutanimate/image-occlusion-enhanced/blob/master/screenshots/screenshot-io-options.png?raw=true)
 
 Clicking on *Ok* will apply the settings. Hitting *Close* or closing the window will dismiss your changes. You can revert to the default options by clicking on *Restore Defaults* and confirming with *Ok*.
 
