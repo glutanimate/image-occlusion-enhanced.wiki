@@ -35,6 +35,8 @@ Important note: *Image Occlusion Enhanced has recently undergone a major update 
 
 **Adding Mode**
 
+The alternate hotkeys also close the window after adding the cards.
+
 - <kbd>Alt</kbd> + <kbd>A</kbd> or <kbd>Ctrl</kbd> + <kbd>Return</kbd>: Create "Hide All, Reveal One" notes
 - <kbd>Alt</kbd> + <kbd>R</kbd> or <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Return</kbd>+ : Create "Hide All, Reveal One" notes
 - <kbd>Alt</kbd> + <kbd>O</kbd> or <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Return</kbd>: Create "Hide One, Reveal All" notes
