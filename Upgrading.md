@@ -14,7 +14,7 @@
 
 ### Installation
 
-*Image Occlusion Enhanced* uses a different folder structure now. Previous versions of Image Occlusion, including earlier releases of IO Enhanced, will have to be removed before installing version 1.0.0.
+*Image Occlusion Enhanced* uses a different folder structure now. As a result, previous versions of Image Occlusion, including earlier releases of IO Enhanced, will have to be removed before installing version 1.0.0.
 
 To remove an earlier release, go to *Tools* → *Add-ons* → *Image Occlusion 2* and click *Delete...*. Restart Anki and then proceed with the [general installation instructions](Installation) for the add-on.
 
