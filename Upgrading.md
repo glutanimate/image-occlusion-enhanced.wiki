@@ -46,7 +46,7 @@ You can now switch to a different image right from the IO Editor. This won't cle
 
 ### Updating Old Notes
 
-You can continue using and reviewing older IO notes in your collection as before, but if you want to use the new editing feature on them you will frist have to migrate them to the new note type. Here are the step-by-step instructions you will have to follow:
+You can continue reviewing older IO notes in your collection as before, but in order to edit them you will first have to migrate them to the new note type. Here are the step-by-step instructions you will have to follow:
 
 -----
 
