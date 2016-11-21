@@ -144,12 +144,56 @@ The same principle applies to the Styling field. Please don't edit any of the st
 
 **Styling Tweak Examples**
 
-These are various styling tweaks for the Image Occlusion card template, some of which were submitted by IO users (thanks!). To apply any of these, simply copy the code on the right and place it at the end of the *Styling* section in the IO *Cards* dialog.
+These are various styling tweaks for the Image Occlusion card template, some of which were submitted by IO users (thanks!). To apply any of these, simply copy the code and place it at the end of the *Styling* section in the IO *Cards* dialog.
+
+**Smaller Tweaks**
 
 |                 Modification                 |                  CSS code                  |
 |----------------------------------------------|--------------------------------------------|
 | Always display images in their original size | `img {max-width: none; max-height: none;}` |
 |                                              |                                            |
+
+**Styling Overhauls**
+
+*Marginless centered cards*
+
+This modification centers the content of your IO cards in both directions and removes all margins, using the available screen real estate as efficiently as possible.
+
+```css
+body {
+    margin: 0;
+}
+.card {
+    position: absolute;
+    width: 99%;
+    height: 99%;
+    display: -webkit-box;
+    -webkit-box-align: stretch;
+    -webkit-box-pack: center;
+    -webkit-box-orient: vertical;
+}
+img {
+    max-width: 100%;
+    max-height: 100%;
+}
+io-footer {
+    max-width: 100%;
+    margin-top: 0em;
+    margin: auto 0.5%;
+}
+.mobile .card img {
+    max-width: auto;
+    max-height: none;
+}
+.mobile .card {
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+}
+.mobile #content {
+    margin: 0 auto;
+}
+```
 
 ### Fixing a broken note type or template
 
