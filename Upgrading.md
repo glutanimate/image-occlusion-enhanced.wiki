@@ -1,26 +1,28 @@
+## Upgrading to IO Enhanced v1.0.0
+
 <!-- MarkdownTOC -->
 
-- [Upgrading From an Earlier IO Enhanced Release](#upgrading-from-an-earlier-io-enhanced-release)
-    - [Installation](#installation)
-    - [Overview of Important Workflow Changes](#overview-of-important-workflow-changes)
-    - [Updating Old Notes](#updating-old-notes)
-        - [Changing The Note Type](#changing-the-note-type)
-        - [Making Your Notes Editable](#making-your-notes-editable)
-        - [Skipped Notes](#skipped-notes)
+- [Installation](#installation)
+- [Overview of Important Workflow Changes](#overview-of-important-workflow-changes)
+    - [Note Editing](#note-editing)
+    - [Occlusion Modes](#occlusion-modes)
+    - [Image Changing Button](#image-changing-button)
+- [Updating Old Image Occlusion Notes](#updating-old-image-occlusion-notes)
+    - [Changing The Note Type](#changing-the-note-type)
+    - [Making Your Notes Editable](#making-your-notes-editable)
+    - [Skipped Notes](#skipped-notes)
 
 <!-- /MarkdownTOC -->
 
-## Upgrading From an Earlier IO Enhanced Release
-
-### Installation
+## Installation
 
 *Image Occlusion Enhanced* uses a different folder structure now. As a result, previous versions of Image Occlusion, including earlier releases of IO Enhanced, will have to be removed before installing version 1.0.0.
 
 To remove an earlier release, go to *Tools* → *Add-ons* → *Image Occlusion 2* and click *Delete...*. Restart Anki and then proceed with the [general installation instructions](Installation) for the add-on.
 
-### Overview of Important Workflow Changes
+## Overview of Important Workflow Changes
 
-**Note Editing**
+### Note Editing
 
 You can now edit existing IO notes. Please make sure to familiarize yourself with the [Wiki section on Editing](Basic use#editing-cards) before using this feature.
 
@@ -32,19 +34,19 @@ IO notes that were created with earlier versions of Image Occlusion will first h
 
 ----
 
-**Occlusion Modes**
+### Occlusion Modes
 
 - The *nonoverlapping* occlusion type is now called *Hide All, Reveal One*
 - The *overlapping* occlusion type is now called *Hide One, Reveal All*
 - A new occlusion type called *Hide All, Reveal All* is now available. Functionally this one sits between the other two in that it hides all masks on the front, but also reveals all of them on the back.
 
-**Image Changing Button**
+### Image Changing Button
 
 You can now switch to a different image right from the IO Editor. This won't clear any of your existing masks or field data, and is mostly meant as a quick way of switching to a different version of the same base image.
 
 *For a full list of all changes please make sure to check out the changelogs posted in the [Releases](https://github.com/Glutanimate/image-occlusion-enhanced/releases) section*
 
-### Updating Old Notes
+## Updating Old Image Occlusion Notes
 
 You can continue reviewing older IO notes in your collection as before, but in order to edit them you will first have to migrate them to the new note type. Here are the step-by-step instructions you will have to follow:
 
@@ -54,17 +56,18 @@ You can continue reviewing older IO notes in your collection as before, but in o
 
 -----
 
-#### Changing The Note Type
+### Changing The Note Type
 
 Your older IO notes will either be using the original *Image Q/A 2.0* note type or *Image Q/A 2.0 Enhanced*. In order to prepare them for the next step you will first have to switch them over to the new *Image Occlusion Enhanced* note type. For this we will be using Anki's inbuilt *Change Note Type* dialog:
 
 1. Head to the card browser
-2. Select the notes you want to update
-3. Go to *Tools* → *Change Note Type*
-4. Set the following options in the dialog that appears next:
+2. To get an overview of all your existing IO notes you can click on the corresponding note type entries in the sidebar on the left (above the tag section).
+3. Select the IO notes you want to update (using Shift-/or Ctrl-click)
+4. Go to *Tools* → *Change Note Type*
+5. Set the following options in the dialog that appears next:
     - New note type: *Image Occlusion Enhanced*
     - Change card to: *IO Card*
-5. Choose the right field assignment settings depending on the note type of the selected notes:
+6. Choose the right field assignment settings depending on the note type of the selected notes:
 
     *Image Q/A 2.0 Enhanced*
 
@@ -89,12 +92,12 @@ Your older IO notes will either be using the original *Image Q/A 2.0* note type 
     - Header → Header
     - Footer → Footer
 
-6. Double-check if you've set everything up properly
-7. Click OK
+7. Double-check if you've set everything up properly
+8. Click OK
 
 Make sure to check if your notes have been converted correctly. If not, you might be able to undo your changes by going to *Edit* → *Undo*. This will only work for the last action in the browser. If you've modified anything in the meantime, undoing the note type change won't work anymore.
 
-#### Making Your Notes Editable
+### Making Your Notes Editable
 
 Changing your notes to the new note type alone is not enough to make them editable. The editing feature needs a few fields set up in a very specific way to work properly. *Image Occlusion Enhanced* comes with a note converter that can do this automatically. However, this is an **experimental** feature and the following caveat applies:
 
@@ -116,7 +119,7 @@ The note converter will now process all selected notes. This can take a while de
 
 Notes that have been successfully converted will be tagged with `.io-converted`, so that you can tell them apart from unconverted notes. Feel free to remove this tag as soon as you don't need it anymore.
 
-#### Skipped Notes
+### Skipped Notes
 
 The note converter will sometimes skip specific notes. This can occur for a variety of reasons:
 

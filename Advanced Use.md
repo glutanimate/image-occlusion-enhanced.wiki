@@ -77,7 +77,7 @@ Please understand that some of the points in the video might be out of date. You
 
 In some cases you might want to occlude multiple labels at once. This is where grouping comes into play:
 
-1. Select the items you want group together
+1. Select the items you want group together (you can use <kbd>Shift</kbd> + <kbd>click</kbd> to select multiple non-adjacent items)
 2. Press the <kbd>G</kbd> key
 
 The selected items should now form a single mask.
