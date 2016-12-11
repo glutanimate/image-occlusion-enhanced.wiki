@@ -3,21 +3,22 @@ Important note: *Image Occlusion Enhanced has recently undergone a major update 
 <!-- MarkdownTOC -->
 
 - [General information](#general-information)
-  - [Basic troubleshooting procedure](#basic-troubleshooting-procedure)
-  - [Resetting note type and template to the defaults](#resetting-note-type-and-template-to-the-defaults)
-    - [Note type](#note-type)
-    - [Card template](#card-template)
+    - [Basic troubleshooting procedure](#basic-troubleshooting-procedure)
+    - [Resetting note type and template to the defaults](#resetting-note-type-and-template-to-the-defaults)
+        - [Note type](#note-type)
+        - [Card template](#card-template)
 - [Specific issues](#specific-issues)
-  - [Answers flash for a half a second when reviewing cards](#answers-flash-for-a-half-a-second-when-reviewing-cards)
-  - [The Masks Editor is very glitchy for me](#the-masks-editor-is-very-glitchy-for-me)
-  - [An Error message appears whenever I try to review Image Occlusion cards or look at them in the Browser](#an-error-message-appears-whenever-i-try-to-review-image-occlusion-cards-or-look-at-them-in-the-browser)
-  - [The Masks Editor won't appear](#the-masks-editor-wont-appear)
-  - [I get an 'Unicode' or 'filename syntax' error message when opening an image](#i-get-an-unicode-or-filename-syntax-error-message-when-opening-an-image)
-  - [Can't open GIFs in Image Occlusion](#cant-open-gifs-in-image-occlusion)
-  - [The add-on creates more cards than it should](#the-add-on-creates-more-cards-than-it-should)
-  - [Some of my Image Occlusion cards are empty](#some-of-my-image-occlusion-cards-are-empty)
-  - [My custom labels and background shapes don't seem to be working](#my-custom-labels-and-background-shapes-dont-seem-to-be-working)
-  - [My Image Occlusion cards always end up in the wrong deck](#my-image-occlusion-cards-always-end-up-in-the-wrong-deck)
+    - [Answers flash for a half a second when reviewing cards](#answers-flash-for-a-half-a-second-when-reviewing-cards)
+    - [The editor is very glitchy for me](#the-editor-is-very-glitchy-for-me)
+    - [An error message appears whenever I try to review IO cards or look at them in the Browser](#an-error-message-appears-whenever-i-try-to-review-io-cards-or-look-at-them-in-the-browser)
+    - [The editor won't appear](#the-editor-wont-appear)
+    - [I get a 'unicode' or 'filename syntax' error message when opening an image](#i-get-a-unicode-or-filename-syntax-error-message-when-opening-an-image)
+    - [Can't open gifs in Image Occlusion](#cant-open-gifs-in-image-occlusion)
+    - [The add-on creates more cards than it should](#the-add-on-creates-more-cards-than-it-should)
+    - [Some of my IO cards are empty](#some-of-my-io-cards-are-empty)
+    - [My custom labels and background shapes don't seem to be working](#my-custom-labels-and-background-shapes-dont-seem-to-be-working)
+    - [The editor won't let me select shapes](#the-editor-wont-let-me-select-shapes)
+    - [My IO cards always end up in the wrong deck](#my-io-cards-always-end-up-in-the-wrong-deck)
 
 <!-- /MarkdownTOC -->
 
@@ -233,17 +234,17 @@ Known issue on macOS. No workaround so far, I'm afraid.
 
 [Issue link](https://github.com/Glutanimate/image-occlusion-enhanced/issues/15)
 
-### The Masks Editor is very glitchy for me
+### The editor is very glitchy for me
 
 Another macOS issue. Sorry, but as with the previous issue the problem lies deeper than Image Occlusion or even Anki itself. So no fix so far.
 
-### An Error message appears whenever I try to review Image Occlusion cards or look at them in the Browser
+### An error message appears whenever I try to review IO cards or look at them in the Browser
 
 Probably an issue with your local Image Occlusion note type. Please try [restoring it to the defaults](#note-type). Following that, please read [this](Customization#note-type) and update *Image Occlusion Enhanced* to the latest release. More recent versions of the add-on prevent you from creating new IO notes if your note type is misconfigured.
 
 [Forum link](https://anki.tenderapp.com/discussions/add-ons/8138-image-occlusion-20-enhanced-list-index-out-of-range-in-_renderqa)
 
-### The Masks Editor won't appear
+### The editor won't appear
 
 If you're using Windows this might be because of special characters in your Windows user name. Some users have been able to fix this successfully by changing their Anki profile location and/or switching to a different Windows user name:
 
@@ -255,13 +256,13 @@ If your user name doesn't contain any special characters you might just have to 
 
 [Issue link](https://github.com/Glutanimate/image-occlusion-enhanced/issues/13)
 
-### I get an 'Unicode' or 'filename syntax' error message when opening an image
+### I get a 'unicode' or 'filename syntax' error message when opening an image
 
 Your image likely contains special characters that cause issues when using IO on Windows. Please try renaming your file and/or moving it to a directory that doesn't contain any special characters in its path.
 
 [Issue link](https://github.com/Glutanimate/image-occlusion-enhanced/issues/5)
 
-### Can't open GIFs in Image Occlusion
+### Can't open gifs in Image Occlusion
 
 GIFs currently aren't supported on macOS and Windows.
 
@@ -276,15 +277,19 @@ This could be because of two things:
     
     If you suspect that this is the case, try clicking on the grey background after you've drawn your occlusions. Then either use 'A' to highlight all shapes or 'Tab' to iterate through them. This should help you find accidental occlusions if there are any. Switching off the image layer in the layers sidebar on the right and zooming in slightly might make it easier to see them. Delete the additional shapes and the add-on should create the correct number of cards.
 
-### Some of my Image Occlusion cards are empty
+### Some of my IO cards are empty
 
 Please see [above](#the-add-on-creates-more-cards-than-it-should).
 
 ### My custom labels and background shapes don't seem to be working
 
-Please make sure to use the Labels layer when adding custom labels or other elements to the background picture. Anything you draw on the Picture layer will get removed. Please see here for more information: [Using the layers dialog to create custom labels](Tips#using-the-layers-dialog-to-create-custom-labels)
+Please make sure to use the *Labels* layer when adding custom labels or other elements to the background picture. See here for more information: [Custom Labels](Advanced%20Use#custom-labels).
 
-### My Image Occlusion cards always end up in the wrong deck
+### The editor won't let me select shapes
+
+Make sure you have the right layer selected. Only shapes in the current layer are selectable.
+
+### My IO cards always end up in the wrong deck
 
 The add-on will automatically try to use your last-used deck (the one you last added notes to). If you want to change the target deck you will have to use the deck selection button on the *Fields* Tab of the IO Editor (not the one in Anki's regular *Editor* window).
 
