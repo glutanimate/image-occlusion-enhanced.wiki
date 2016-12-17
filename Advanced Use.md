@@ -72,6 +72,8 @@ Please understand that some of the points in the video might be out of date. You
 - <kbd>F</kbd> or <kbd>Ctrl</kbd> + <kbd>F</kbd> to fit the image to the canvas
 - <kbd>CTRL</kbd> + <kbd>Z/Y</kbd> to undo/redo
 - <kbd>X</kbd> to show the layers side panel
+- <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>L</kbd> to switch to the *Labels* layer
+- <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>M</kbd> to switch to the *Masks* layer
 
 ### Grouping Items
 
