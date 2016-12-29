@@ -1,24 +1,23 @@
-Important note: *Image Occlusion Enhanced has recently undergone a major update which means that most of the information provided in this Wiki only applies to the latest version. Please make sure to update your local add-on installation and read [this section](Upgrading) before proceeding.*
-
 <!-- MarkdownTOC -->
 
 - [General information](#general-information)
-    - [Basic troubleshooting procedure](#basic-troubleshooting-procedure)
-    - [Resetting note type and template to the defaults](#resetting-note-type-and-template-to-the-defaults)
-        - [Note type](#note-type)
-        - [Card template](#card-template)
+  - [Basic troubleshooting procedure](#basic-troubleshooting-procedure)
+  - [Resetting note type and template to the defaults](#resetting-note-type-and-template-to-the-defaults)
+    - [Note type](#note-type)
+    - [Card template](#card-template)
 - [Specific issues](#specific-issues)
-    - [Answers flash for a half a second when reviewing cards](#answers-flash-for-a-half-a-second-when-reviewing-cards)
-    - [The editor is very glitchy for me](#the-editor-is-very-glitchy-for-me)
-    - [An error message appears whenever I try to review IO cards or look at them in the Browser](#an-error-message-appears-whenever-i-try-to-review-io-cards-or-look-at-them-in-the-browser)
-    - [The editor won't appear](#the-editor-wont-appear)
-    - [I get a 'unicode' or 'filename syntax' error message when opening an image](#i-get-a-unicode-or-filename-syntax-error-message-when-opening-an-image)
-    - [Can't open gifs in Image Occlusion](#cant-open-gifs-in-image-occlusion)
-    - [The add-on creates more cards than it should](#the-add-on-creates-more-cards-than-it-should)
-    - [Some of my IO cards are empty](#some-of-my-io-cards-are-empty)
-    - [My custom labels and background shapes don't seem to be working](#my-custom-labels-and-background-shapes-dont-seem-to-be-working)
-    - [The editor won't let me select shapes](#the-editor-wont-let-me-select-shapes)
-    - [My IO cards always end up in the wrong deck](#my-io-cards-always-end-up-in-the-wrong-deck)
+  - [Answers flash for a half a second when reviewing cards](#answers-flash-for-a-half-a-second-when-reviewing-cards)
+  - [The editor is very glitchy for me](#the-editor-is-very-glitchy-for-me)
+  - [An error message appears whenever I try to review IO cards or look at them in the Browser](#an-error-message-appears-whenever-i-try-to-review-io-cards-or-look-at-them-in-the-browser)
+  - [The editor won't appear](#the-editor-wont-appear)
+  - [I get a 'unicode' or 'filename syntax' error message when opening an image](#i-get-a-unicode-or-filename-syntax-error-message-when-opening-an-image)
+  - [Can't open gifs in Image Occlusion](#cant-open-gifs-in-image-occlusion)
+  - [The add-on creates more cards than it should](#the-add-on-creates-more-cards-than-it-should)
+  - [Some of my IO cards are empty](#some-of-my-io-cards-are-empty)
+  - [My custom labels and background shapes don't seem to be working](#my-custom-labels-and-background-shapes-dont-seem-to-be-working)
+  - [The editor won't let me select shapes](#the-editor-wont-let-me-select-shapes)
+  - [My IO cards always end up in the wrong deck](#my-io-cards-always-end-up-in-the-wrong-deck)
+  - [Transparency/Opacity settings don't seem to apply to masks](#transparencyopacity-settings-dont-seem-to-apply-to-masks)
 
 <!-- /MarkdownTOC -->
 
@@ -294,3 +293,13 @@ Make sure you have the right layer selected. Only shapes in the current layer ar
 The add-on will automatically try to use your last-used deck (the one you last added notes to). If you want to change the target deck you will have to use the deck selection button on the *Fields* Tab of the IO Editor (not the one in Anki's regular *Editor* window).
 
 If your cards still end up in another deck you might have a deck override set for the Image Occlusion note type. Please refer to [Card template](#card-template) for instructions on how to undo this.
+
+### Transparency/Opacity settings don't seem to apply to masks
+
+Support for opacity is very buggy in SVG-Edit (the image editor used by IO). In the past this would cause a lot of headaches, especially for OS X users. You can imagine how frustrating it can be when all your occlusion shapes that were meant to cover up your labels suddenly come out transparent. That's why the add-on now automatically strips all types of opacity attributes from the mask image. There's some more information on this [here](https://github.com/Glutanimate/image-occlusion-enhanced/issues/21#issuecomment-258643011).
+
+If your workflow depends on having opacity available, you can edit the add-on's source code. Specifically you will have to replace [this line](https://github.com/Glutanimate/image-occlusion-enhanced/blob/master/image_occlusion_enhanced/ngen.py#L71) in /image_occlusion_enhanced/ngen.py with:
+
+```python
+self.stripattr = []
+```

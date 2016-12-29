@@ -1,5 +1,3 @@
-Important note: *Image Occlusion Enhanced has recently undergone a major update which means that most of the information provided in this Wiki only applies to the latest version. Please make sure to update your local add-on installation and read [this section](Upgrading) before proceeding.*
-
 <!-- MarkdownTOC -->
 
 - [Adding Cards](#adding-cards)
@@ -43,7 +41,11 @@ You can now switch to a different image right from the IO Editor dialog. This wo
 
 ### Video Tutorial
 
-As this is a new feature in v1.0.0 there is no video covering this topic, yet.
+You can refer to the following tutorial video for a general overview of the topics covered in this Wiki section:
+
+[![YouTube: Image Occlusion Enhanced for Anki - Usage](https://i.ytimg.com/vi/G1iI62Hfn7Q/mqdefault.jpg)](https://www.youtube.com/watch?v=G1iI62Hfn7Q)
+
+Please understand that some of the points in the video might be out of date. You will always find the most recent information in this Wiki.
 
 ### General Instructions
 

@@ -1,14 +1,12 @@
-Important note: *Image Occlusion Enhanced has recently undergone a major update which means that most of the information provided in this Wiki only applies to the latest version. Please make sure to update your local add-on installation and read [this section](Upgrading) before proceeding.*
-
 <!-- MarkdownTOC -->
 
 - [Options](#options)
 - [Customization outside of the Options dialog](#customization-outside-of-the-options-dialog)
-  - [Note type](#note-type)
-    - [Anki's 'Note Types' dialog](#ankis-note-types-dialog)
-    - [Anki's 'Fields' dialog](#ankis-fields-dialog)
-    - [Anki's "Cards" dialog](#ankis-cards-dialog)
-  - [Fixing a broken note type or template](#fixing-a-broken-note-type-or-template)
+    - [Note type](#note-type)
+        - [Anki's 'Note Types' dialog](#ankis-note-types-dialog)
+        - [Anki's 'Fields' dialog](#ankis-fields-dialog)
+        - [Anki's "Cards" dialog](#ankis-cards-dialog)
+    - [Fixing a broken note type or template](#fixing-a-broken-note-type-or-template)
 - [Complementary Add-ons](#complementary-add-ons)
 
 <!-- /MarkdownTOC -->

@@ -1,5 +1,3 @@
-Important note: *Image Occlusion Enhanced has recently undergone a major update which means that most of the information provided in this Wiki only applies to the latest version. Please make sure to update your local add-on installation and read [this section](Upgrading) before proceeding.*
-
 <!-- MarkdownTOC -->
 
 - [Video Tutorial](#video-tutorial)
