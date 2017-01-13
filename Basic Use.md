@@ -41,11 +41,13 @@ You can now switch to a different image right from the IO Editor dialog. This wo
 
 ### Video Tutorial
 
-You can refer to the following tutorial video for a general overview of the topics covered in this Wiki section:
+You can refer to the following tutorial videos for a general overview of the topics covered in this Wiki section:
 
-[![YouTube: Image Occlusion Enhanced for Anki - Usage](https://i.ytimg.com/vi/G1iI62Hfn7Q/mqdefault.jpg)](https://www.youtube.com/watch?v=G1iI62Hfn7Q)
+[![YouTube: Image Occlusion Enhanced for Anki - Editing](https://i.ytimg.com/vi/G1iI62Hfn7Q/mqdefault.jpg)](https://www.youtube.com/watch?v=G1iI62Hfn7Q)
 
-Please understand that some of the points in the video might be out of date. You will always find the most recent information in this Wiki.
+[![YouTube: Image Occlusion Enhanced for Anki - Advanced Editing](https://i.ytimg.com/vi/Kg0fRNb58Ik/mqdefault.jpg)](https://www.youtube.com/watch?v=Kg0fRNb58Ik)
+
+Please understand that some of the points in the videos might be out of date. You will always find the most recent information in this Wiki.
 
 ### General Instructions
 

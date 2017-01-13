@@ -8,6 +8,7 @@
     - [Occlusion Modes](#occlusion-modes)
     - [Image Changing Button](#image-changing-button)
 - [Updating Old Image Occlusion Notes](#updating-old-image-occlusion-notes)
+    - [Video Tutorial](#video-tutorial)
     - [Changing The Note Type](#changing-the-note-type)
     - [Making Your Notes Editable](#making-your-notes-editable)
     - [Skipped Notes](#skipped-notes)
@@ -55,6 +56,14 @@ You can continue reviewing older IO notes in your collection as before, but in o
 **WARNING**: Please read the following steps carefully. Choosing the wrong options might lead to data loss. Try to familiarize yourself with the instructions by first trying them out on a smaller batch of notes. Only then proceed with larger collections. Please always create a backup of your note collection before converting notes. 
 
 -----
+
+### Video Tutorial
+
+You can refer to the following tutorial video for a general overview of the topics covered in this Wiki section:
+
+[![YouTube: Image Occlusion Enhanced for Anki - Updating IO 2.0 Cards for Editing](https://i.ytimg.com/vi/AJ83C1sMYtI/mqdefault.jpg)](https://www.youtube.com/watch?v=AJ83C1sMYtI)
+
+Please understand that some of the points in the video might be out of date. You will always find the most recent information in this Wiki.
 
 ### Changing The Note Type
 

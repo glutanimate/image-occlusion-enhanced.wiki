@@ -1,6 +1,8 @@
 <!-- MarkdownTOC -->
 
 - [Options](#options)
+    - [Video Tutorial](#video-tutorial)
+    - [General Instructions](#general-instructions)
 - [Customization outside of the Options dialog](#customization-outside-of-the-options-dialog)
     - [Note type](#note-type)
         - [Anki's 'Note Types' dialog](#ankis-note-types-dialog)
@@ -12,6 +14,16 @@
 <!-- /MarkdownTOC -->
 
 ## Options
+
+### Video Tutorial
+
+You can refer to the following tutorial video for a general overview of the topics covered in this Wiki section:
+
+[![YouTube: Image Occlusion Enhanced for Anki - Options](https://i.ytimg.com/vi/xou_c2AK0_M/mqdefault.jpg)](https://www.youtube.com/watch?v=xou_c2AK0_M)
+
+Please understand that some of the points in the video might be out of date. You will always find the most recent information in this Wiki.
+
+### General Instructions
 
 *Image Occlusion Enhanced* comes with a simple Options menu which you can access from Anki's main screen by going to *Tools* → *Image Occlusion Enhanced Options*:
 

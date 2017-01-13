@@ -125,3 +125,7 @@ This option is inactive by default, but you can enable it for a specific field b
 By default, all fields aside from *Extra 1* and *Extra 2* are available for batch-modifications in Editing mode. Changes to these fields will be synced across all sibling IO notes. Any note-specific content will be overwritten.
 
 You can exclude fields from this by setting them to be ignored in Editing mode. For detailed instructions on how to do this, check out the *Miscellaneous Settings* section of the [Options Wiki](Customization#options).
+
+This is also covered in the following tutorial video:
+
+[![YouTube: Image Occlusion Enhanced for Anki - Advanced Editing](https://i.ytimg.com/vi/Kg0fRNb58Ik/mqdefault.jpg)](https://www.youtube.com/watch?v=Kg0fRNb58I
