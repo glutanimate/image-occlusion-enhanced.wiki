@@ -72,6 +72,7 @@ Please understand that some of the points in the video might be out of date. You
 - <kbd>X</kbd> to show the layers side panel
 - <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>L</kbd> to switch to the *Labels* layer
 - <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>M</kbd> to switch to the *Masks* layer
+- <kbd>Ctrl</kbd> + <kbd>↑</kbd> / <kbd>↓</kbd> to zoom in/out
 
 ### Grouping Items
 
