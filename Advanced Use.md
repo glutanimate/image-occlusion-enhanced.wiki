@@ -128,4 +128,4 @@ You can exclude fields from this by setting them to be ignored in Editing mode. 
 
 This is also covered in the following tutorial video:
 
-[![YouTube: Image Occlusion Enhanced for Anki - Advanced Editing](https://i.ytimg.com/vi/Kg0fRNb58Ik/mqdefault.jpg)](https://www.youtube.com/watch?v=Kg0fRNb58I
+[![YouTube: Image Occlusion Enhanced for Anki - Advanced Editing](https://i.ytimg.com/vi/Kg0fRNb58Ik/mqdefault.jpg)](https://www.youtube.com/watch?v=Kg0fRNb58I)
