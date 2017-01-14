@@ -98,7 +98,7 @@ Each mask shape represents a card. Changes to the mask will edit the correspondi
 
 New groups of existing shapes are treated as new shapes, each generating a new card while deleting all cards of the shapes that are now grouped. The same principle, only in reverse, applies to dissolving an existing group.
 
-Editing existing groups in place without affecting their corresponding can be best achieved by using the [in-group editing feature](Advanced Use#editing-items-within-a-group).
+Editing existing groups in place without affecting their corresponding cards can be best achieved by using the [in-group editing feature](Advanced Use#editing-items-within-a-group).
 
 *Occlusion Type*
 
