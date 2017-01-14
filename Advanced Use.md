@@ -5,7 +5,11 @@
 - [The Masks Editor](#the-masks-editor)
     - [Video Tutorial](#video-tutorial)
     - [Controls](#controls)
+        - [Canvas](#canvas)
+        - [Tools](#tools)
+        - [Layers](#layers)
     - [Grouping Items](#grouping-items)
+    - [Editing Items Within a Group](#editing-items-within-a-group)
     - [Custom Labels](#custom-labels)
     - [Shape Variety](#shape-variety)
 - [The Fields Tab](#the-fields-tab)
@@ -56,23 +60,34 @@ Please understand that some of the points in the video might be out of date. You
 
 ### Controls
 
-- Hold down <kbd>Shift</kbd> while clicking to select multiple shapes
-- When the selection tool (<kbd>S</kbd>) is active: click the <kbd>LMB</kbd> and drag your mouse to select multiple shapes
-- <kbd>G</kbd> to group items
+#### Canvas
+
+- <kbd>+</kbd> / <kbd>-</kbd> to zoom in/out
+- <kbd>MMB</kbd>-drag or <kbd>Space</kbd> + <kbd>LMB</kbd>-drag to pan the canvas
+- <kbd>Shift</kbd>+<kbd>LMB</kbd>-click to select multiple separate shapes
+- <kbd>Shift</kbd> + <kbd>LMB</kbd>-drag to draw a selection rectangle
 - <kbd>A</kbd> to select all items in the current layer
+- <kbd>Shift</kbd> + <kbd>S</kbd> to activate grid-snapping
+- <kbd>F</kbd> or <kbd>Ctrl</kbd> + <kbd>F</kbd> to fit the image to the canvas
+- <kbd>N</kbd> to reset the canvas, deleting all masks and labels
+- <kbd>CTRL</kbd> + <kbd>Z/Y</kbd> to undo/redo
+
+#### Tools
+
 - <kbd>S</kbd> for the selection tool
+- <kbd>Q</kbd> for the panning tool
 - <kbd>R</kbd> for the rectangle tool
 - <kbd>E</kbd> for the ellipse tool
 - <kbd>P</kbd> for the path tool
 - <kbd>V</kbd> for the line tool
 - <kbd>T</kbd> for the text tool
-- <kbd>N</kbd> to reset the canvas, deleting all masks and labels
-- <kbd>F</kbd> or <kbd>Ctrl</kbd> + <kbd>F</kbd> to fit the image to the canvas
-- <kbd>CTRL</kbd> + <kbd>Z/Y</kbd> to undo/redo
+- <kbd>G</kbd> to group/ungroup items
+
+#### Layers
+
 - <kbd>X</kbd> to show the layers side panel
 - <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>L</kbd> to switch to the *Labels* layer
 - <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>M</kbd> to switch to the *Masks* layer
-- <kbd>Ctrl</kbd> + <kbd>↑</kbd> / <kbd>↓</kbd> to zoom in/out
 
 ### Grouping Items
 
@@ -83,7 +98,18 @@ In some cases you might want to occlude multiple labels at once. This is where g
 
 The selected items should now form a single mask.
 
-To ungroup items simply repeat the steps above on a grouped mask
+To ungroup items simply repeat the steps above on a grouped mask.
+
+### Editing Items Within a Group
+
+You don't have to dissolve groups in order to edit the shapes within. Here's what you can do instead:
+
+1. Double-click on the group in question
+2. A new indicator should appear in the top-left corner of your screen, confirming that you are now in an in-group editing mode
+3. You can now modify each individual shape in whatever way you wish. Any shapes you draw in this mode will be part of the group.
+4. As soon as you are done editing the group, click on "Masks" in the top-left corner to go back to the regular canvas
+
+Editing groups in this fashion also holds the advantage of preserving scheduling information when editing existing image occlusion notes.
 
 ### Custom Labels
 
