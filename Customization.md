@@ -158,10 +158,10 @@ These are various styling tweaks for the Image Occlusion card template, some of 
 
 **Smaller Tweaks**
 
-|                 Modification                 |                  CSS code                  |
-|----------------------------------------------|--------------------------------------------|
-| Always display images in their original size | `img {max-width: none; max-height: none;}` |
-|                                              |                                            |
+|                              Modification                              |                                CSS code                                |
+|------------------------------------------------------------------------|------------------------------------------------------------------------|
+| Always display images in their original size                           | `img {max-width: none; max-height: none;}`                             |
+| Scale images to the window width (including scaling up smaller images) | `img {height: auto; width: 100%; max-width: none; max-height: none;}` |
 
 **Styling Overhauls**
 
