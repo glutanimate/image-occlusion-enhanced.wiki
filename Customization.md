@@ -3,12 +3,15 @@
 - [Options](#options)
     - [Video Tutorial](#video-tutorial)
     - [General Instructions](#general-instructions)
-- [Customization outside of the Options dialog](#customization-outside-of-the-options-dialog)
-    - [Note type](#note-type)
-        - [Anki's 'Note Types' dialog](#ankis-note-types-dialog)
-        - [Anki's 'Fields' dialog](#ankis-fields-dialog)
-        - [Anki's "Cards" dialog](#ankis-cards-dialog)
-    - [Fixing a broken note type or template](#fixing-a-broken-note-type-or-template)
+- [Customization Outside of the Options Dialog](#customization-outside-of-the-options-dialog)
+    - [Note Type](#note-type)
+        - [Anki's 'Note Types' Dialog](#ankis-note-types-dialog)
+        - [Anki's 'Fields' Dialog](#ankis-fields-dialog)
+    - [Card Templates](#card-templates)
+        - [Anki's "Cards" Dialog](#ankis-cards-dialog)
+        - [Templates and Styling](#templates-and-styling)
+        - [Styling Tweak Examples](#styling-tweak-examples)
+    - [Fixing a Broken Note Type or Card Template](#fixing-a-broken-note-type-or-card-template)
 - [Complementary Add-ons](#complementary-add-ons)
 
 <!-- /MarkdownTOC -->
@@ -59,11 +62,11 @@ Comma-separated list of fields you would like to ignore when editing notes. If y
 
 A sample list could look like this: `Remarks,Extra 1,Extra 2`. If you've customized your field names please make sure to use the modified name for this list. This list also works for any additional fields you might have added to your note type.
 
-## Customization outside of the Options dialog
+## Customization Outside of the Options Dialog
 
-### Note type
+### Note Type
 
-#### Anki's 'Note Types' dialog
+#### Anki's 'Note Types' Dialog
 
 There are only a limited number of settings you can customize about the *Image Occlusion Enhanced* note type in this screen.
 
@@ -81,9 +84,9 @@ There are only a limited number of settings you can customize about the *Image O
 - Delete the *Image Occlusion Enhanced* note type
     + This will delete all of your IO cards.
 
-#### Anki's 'Fields' dialog
+#### Anki's 'Fields' Dialog
 
-**Default fields**
+**Default Fields**
 
 The default *Image Occlusion Enhanced* note type comes with 11 fields which are all necessary for the add-on to work properly:
 
@@ -121,9 +124,9 @@ Customization of these fields outside the add-on options dialog is limited:
 
 From version 1.0 and up the add-on fully supports custom fields. You can add as many fields to the note type as you want, and rearrange and rename them in any way you wish. Your custom fields will appear next to all other fields in the IO Editor.
 
-#### Anki's "Cards" dialog
+### Card Templates
 
-**Cards**
+#### Anki's "Cards" Dialog
 
 The *Image Occlusion Enhanced* note type only comes with one card by default which is called *IO Card*. You can freely rename this card, but please don't add any additional cards to the note type as this might lead to issues down the line.
 
@@ -132,7 +135,7 @@ Other options you can fully customize in the "Cards" dialog:
 - *More* → *Deck Override*
 - *More* → *Browser Appearance*
 
-**Templates and Styling**
+#### Templates and Styling
 
 The card templates can be fully customized as long you leave the following HTML snippets on both the front and back template intact:
 
@@ -152,7 +155,7 @@ The card templates can be fully customized as long you leave the following HTML 
 
 The same principle applies to the Styling field. Please don't edit any of the styles in the `OCCLUSION CSS` section.
 
-**Styling Tweak Examples**
+#### Styling Tweak Examples
 
 These are various styling tweaks for the Image Occlusion card template, some of which were submitted by IO users (thanks!). To apply any of these, simply copy the code and place it at the end of the *Styling* section in the IO *Cards* dialog.
 
@@ -205,7 +208,7 @@ io-footer {
 }
 ```
 
-### Fixing a broken note type or template
+### Fixing a Broken Note Type or Card Template
 
 If you run into any issues after modifying your note type or template you can try restoring it to default by following the instructions on the [Troubleshooting](Troubleshooting#resetting-note-type-and-template-to-the-defaults) page.
 
