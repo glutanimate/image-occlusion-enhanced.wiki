@@ -1,23 +1,23 @@
 <!-- MarkdownTOC -->
 
 - [General information](#general-information)
-  - [Basic troubleshooting procedure](#basic-troubleshooting-procedure)
-  - [Resetting note type and template to the defaults](#resetting-note-type-and-template-to-the-defaults)
-    - [Note type](#note-type)
-    - [Card template](#card-template)
+    - [Basic troubleshooting procedure](#basic-troubleshooting-procedure)
+    - [Resetting note type and template to the defaults](#resetting-note-type-and-template-to-the-defaults)
+        - [Note type](#note-type)
+        - [Card template](#card-template)
 - [Specific issues](#specific-issues)
-  - [Answers flash for a half a second when reviewing cards](#answers-flash-for-a-half-a-second-when-reviewing-cards)
-  - [The editor is very glitchy for me](#the-editor-is-very-glitchy-for-me)
-  - [An error message appears whenever I try to review IO cards or look at them in the Browser](#an-error-message-appears-whenever-i-try-to-review-io-cards-or-look-at-them-in-the-browser)
-  - [The editor won't appear](#the-editor-wont-appear)
-  - [I get a 'unicode' or 'filename syntax' error message when opening an image](#i-get-a-unicode-or-filename-syntax-error-message-when-opening-an-image)
-  - [Can't open gifs in Image Occlusion](#cant-open-gifs-in-image-occlusion)
-  - [The add-on creates more cards than it should](#the-add-on-creates-more-cards-than-it-should)
-  - [Some of my IO cards are empty](#some-of-my-io-cards-are-empty)
-  - [My custom labels and background shapes don't seem to be working](#my-custom-labels-and-background-shapes-dont-seem-to-be-working)
-  - [The editor won't let me select shapes](#the-editor-wont-let-me-select-shapes)
-  - [My IO cards always end up in the wrong deck](#my-io-cards-always-end-up-in-the-wrong-deck)
-  - [Transparency/Opacity settings don't seem to apply to masks](#transparencyopacity-settings-dont-seem-to-apply-to-masks)
+    - [Answers flash for a half a second when reviewing cards](#answers-flash-for-a-half-a-second-when-reviewing-cards)
+    - [The editor is very glitchy for me](#the-editor-is-very-glitchy-for-me)
+    - [An error message appears whenever I try to review IO cards or look at them in the Browser](#an-error-message-appears-whenever-i-try-to-review-io-cards-or-look-at-them-in-the-browser)
+    - [The editor won't appear](#the-editor-wont-appear)
+    - [I get a 'unicode' or 'filename syntax' error message when opening an image](#i-get-a-unicode-or-filename-syntax-error-message-when-opening-an-image)
+    - [Can't open gifs in Image Occlusion](#cant-open-gifs-in-image-occlusion)
+    - [The add-on creates more cards than it should](#the-add-on-creates-more-cards-than-it-should)
+    - [Some of my IO cards are empty](#some-of-my-io-cards-are-empty)
+    - [My custom labels and background shapes don't seem to be working](#my-custom-labels-and-background-shapes-dont-seem-to-be-working)
+    - [The editor won't let me select shapes](#the-editor-wont-let-me-select-shapes)
+    - [My IO cards always end up in the wrong deck](#my-io-cards-always-end-up-in-the-wrong-deck)
+    - [Transparency/Opacity settings don't seem to apply to masks](#transparencyopacity-settings-dont-seem-to-apply-to-masks)
 
 <!-- /MarkdownTOC -->
 
@@ -195,7 +195,7 @@ To restore the original card template please do the following:
   <div id="io-original">{{Image}}</div>
 </div>
 {{#Footer}}<div id="io-footer">{{Footer}}</div>{{/Footer}}
-<button id="io-revl-btn" onclick="toggle();">Reveal All Masks</button>
+<button id="io-revl-btn" onclick="toggle();">Toggle Masks</button>
 <div id="io-extra-wrapper">
   <div id="io-extra">
     {{#Remarks}}
