@@ -47,12 +47,12 @@ To restore the original note type please do the following:
 ID (hidden)
 Header
 Image
+Question Mask
 Footer
 Remarks
 Sources
 Extra 1
 Extra 2
-Question Mask
 Answer Mask
 Original Mask
 ```
@@ -163,15 +163,19 @@ To restore the original card template please do the following:
   font-size: 0.5em;
 }
 
-/* ADJUSTMENTS FOR MOBILE */
+/* ADJUSTMENTS FOR MOBILE DEVICES */
 
-.card .mobile, #content .mobile {
-  font-size: 100%;
+.mobile .card, .mobile #content {
+  font-size: 120%;
   margin: 0;
 }
 
-#io-extra-wrapper .mobile {
+.mobile #io-extra-wrapper {
   width: 95%;
+}
+
+.mobile #io-revl-btn {
+  font-size: 0.8em;
 }
 ```
 
