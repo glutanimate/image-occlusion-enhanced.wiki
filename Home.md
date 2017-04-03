@@ -2,8 +2,8 @@
 
 - [Frequently Asked Questions](FAQ)
 - [Installation](Installation)
-- [Basic Use](Basic Use)
-- [Advanced Use](Advanced Use)
+- [Basic Use](Basic-Use)
+- [Advanced Use](Advanced-Use)
 - [Customization](Customization)
 - [Troubleshooting](Troubleshooting)
 
