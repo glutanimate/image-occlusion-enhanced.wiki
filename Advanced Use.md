@@ -25,6 +25,7 @@
 
 **All Modes**
 
+- <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>O</kbd>: Invoke Image Occlusion Enhanced
 - <kbd>Alt</kbd> + <kbd>M</kbd>: Switch focus to Masks Editor
 - <kbd>Alt</kbd> + <kbd>F</kbd>: Switch focus to Fields Tab
 - <kbd>Ctrl</kbd> + <kbd>Tab</kbd>: Switch Tabs

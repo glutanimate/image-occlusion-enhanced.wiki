@@ -19,6 +19,8 @@
   - [The editor won't let me select shapes](#the-editor-wont-let-me-select-shapes)
   - [My IO cards always end up in the wrong deck](#my-io-cards-always-end-up-in-the-wrong-deck)
   - [Transparency/Opacity settings don't seem to apply to masks](#transparencyopacity-settings-dont-seem-to-apply-to-masks)
+  - [Images having the wrong rotation setting](#images-having-the-wrong-rotation-setting)
+  - [Issues with touch screens](#issues-with-touch-screens)
 
 <!-- /MarkdownTOC -->
 
@@ -312,3 +314,17 @@ If your workflow depends on having opacity available, you can edit the add-on's 
 ```python
 self.stripattr = []
 ```
+
+### Images having the wrong rotation setting
+
+This is a general issue with how Anki handles images that are rotated through their EXIF metadata. You will see the same behaviour in regular Anki flashcards. In order to display the images in their original orientation you will have to rotate them manually. Please see [here](https://www.howtogeek.com/254830/why-your-photos-dont-always-appear-correctly-rotated/) for more information.
+
+### Issues with touch screens
+
+All versions of IO use an external library called SVG Edit to handle the actual mask editing. This is a javascript-based vector graphics editor that is primarily designed for the web, but we can use it in Anki by embedding it into a web view, which is essentially just a compact version of a web browser.
+
+Although SVG Edit does include some adjustments for touchscreen devices, they don't work properly within Anki's web view, which is very old and plagued by bugs. In fact, the web view version Anki ships with [isn't even capable of telling touch devices apart from non-touch devices](https://bugs.webkit.org/show_bug.cgi?id=60879.
+
+For the longest time IO would use SVG Edit's touch mode by default. This resulted in a lot of headaches for desktop users which constitute the majority of IO's userbase, and thus when I took over maintenance of the add-on I switched this around, so that SVG Edit would be set to use mouse events by default. With the current state of things, I had to choose between either forcing all users on touch devices to use slightly suboptimal controls, or making the add-on incredibly buggy on regular desktops. I went with the lesser of two evils, I think.
+
+All of this is hopefully going to improve once Anki 2.1 comes out, and I find the time to update Image Occlusion for it. 2.1 uses a very modern web view that is based on Chromium and should have much better support for touch events.
