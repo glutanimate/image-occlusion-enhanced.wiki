@@ -69,6 +69,7 @@ Please understand that some of the points in the video might be out of date. You
 - <kbd>Shift</kbd> + <kbd>LMB</kbd>-drag to draw a selection rectangle
 - <kbd>A</kbd> to select all items in the current layer
 - <kbd>Shift</kbd> + <kbd>S</kbd> to activate grid-snapping
+- <kbd>W</kbd> to toggle wireframe mode (great for looking beneath your masks)
 - <kbd>F</kbd> or <kbd>Ctrl</kbd> + <kbd>F</kbd> to fit the image to the canvas
 - <kbd>N</kbd> to reset the canvas, deleting all masks and labels
 - <kbd>CTRL</kbd> + <kbd>Z/Y</kbd> to undo/redo
