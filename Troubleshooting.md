@@ -73,8 +73,8 @@ To restore the original card template please do the following:
 1. Go to *Tools* → *Manage Note Types*
 2. Select the *Image Occlusion Enhanced* entry
 3. Click on *Cards*
-4. *If you are having trouble with extra cards being generated*: There should only be one Tab at top called *IO Card*. If there is more than one Tab please close the other ones by clicking on the *X*. This will remove all extraneous cards you might have added by accident.
-5. *If you are having trouble with your cards always ending up in one deck*: Click on *More* and make sure that it says *Deck override (off)* in the menu. If the override is on you will have to click on that menu option and clear out the deck name in the window that appears subsequently.
+4. *If you are having trouble with extra cards being generated*: There should only be one entry (*IO Card*) in the *Card Type* drop-down at the top. If there is more than one entry, please select it, and then under *Options* to the right, click *Remove Card Type*, confirming the prompt coming up. This will remove all extraneous cards you might have added by accident.
+5. *If you are having trouble with your cards always ending up in one deck*: Click on *Options* and make sure that it says *Deck override (off)* in the menu. If the override is on you will have to click on that menu option and clear out the deck name in the window that appears subsequently.
 6. *If you are having trouble with your card formatting*: Please fully restore the card template by copying and pasting the snippets below into the respective template fields.
 
 **Default Front Template**
