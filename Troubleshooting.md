@@ -66,6 +66,8 @@ Having performed the check, you might still be left with some empty cards in you
 
 #### Card template
 
+Last updated: 2022-07-08 (IOE v1.4.0)
+
 To restore the original card template please do the following:
 
 1. Go to *Tools* → *Manage Note Types*
@@ -85,6 +87,21 @@ To restore the original card template please do the following:
   <div id="io-original">{{Image}}</div>
 </div>
 <div id="io-footer">{{Footer}}</div>
+
+<script>
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = "visible";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
 {{/Image}}
 ```
 
@@ -112,7 +129,8 @@ To restore the original card template please do the following:
   position:relative;
   top:0;
   width:100%;
-  z-index:2
+  z-index:2;
+  visibility: hidden;
 }
 
 #io-wrapper {
@@ -134,7 +152,6 @@ To restore the original card template please do the following:
   margin-top: 0.8em;
   font-style: italic;
 }
-
 
 #io-extra-wrapper{
   /* the wrapper is needed to center the
@@ -186,16 +203,6 @@ To restore the original card template please do the following:
 
 ```html
 {{#Image}}
-<script>
-  // Toggle answer mask on clicking the image
-  var toggle = function() {
-    var amask = document.getElementById('io-overlay');
-    if (amask.style.display === 'block' || amask.style.display === '')
-      amask.style.display = 'none';
-    else
-      amask.style.display = 'block'
-  }
-</script>
 <div id="io-header">{{Header}}</div>
 <div id="io-wrapper">
   <div id="io-overlay">{{Answer Mask}}</div>
@@ -227,6 +234,30 @@ To restore the original card template please do the following:
     {{/Extra 2}}
   </div>
 </div>
+
+<script>
+// Toggle answer mask on clicking the image
+var toggle = function() {
+  var amask = document.getElementById('io-overlay');
+  if (amask.style.display === 'block' || amask.style.display === '')
+    amask.style.display = 'none';
+  else
+    amask.style.display = 'block'
+}
+
+// Prevent original image from loading before mask
+aFade = 50, qFade = 0;
+var mask = document.querySelector('#io-overlay>img');
+function loaded() {
+    var original = document.querySelector('#io-original');
+    original.style.visibility = "visible";
+}
+if (mask === null || mask.complete) {
+    loaded();
+} else {
+    mask.addEventListener('load', loaded);
+}
+</script>
 {{/Image}}
 ```
 
